@@ -62,8 +62,8 @@ def load_guides():
 
 def guide_cards(items):
     if not items:
-        return ('<div class="empty">Our first guides for this topic are being written now. '
-                'Check back this week, or see <a class="link-arrow" href="/guides/">all guides</a>.</div>')
+        return ('<div class="empty">Our first guides are being written now and start publishing this week. '
+                'New guides arrive four times a week.</div>')
     out = ['<div class="row">']
     for g in items:
         mins = f'{g.get("minutes", "")} min read · ' if g.get("minutes") else ""
