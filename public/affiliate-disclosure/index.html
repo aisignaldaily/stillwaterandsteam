@@ -17,6 +17,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{var c=localStorage.getItem('sws-consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
+gtag('js',new Date());gtag('config','G-MTJCE8DFMC');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTJCE8DFMC"></script>
 </head>
 <body>
 <div class="perks"><strong>Reader perks:</strong> some brands give extra savings when you shop through our links or use our reader codes. <a href="/deals/">See current deals</a></div>
@@ -67,5 +75,17 @@
 <p class="copy">© 2026 Stillwater &amp; Steam · Information only, not medical advice.</p>
 </div>
 </footer>
+<div id="consent" class="consent" hidden>
+<p>We use Google Analytics cookies to see which guides are useful. <a href="/privacy/">Privacy policy</a></p>
+<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied" class="ghost">Decline</button>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('/go/')===0){gtag('event','affiliate_click',{brand:h.split('/')[2]||'',link_url:h,page_path:location.pathname,transport_type:'beacon'});}
+else if(/^https?:/.test(h)&&a.hostname!==location.hostname&&a.closest('.prose')){gtag('event','brand_link_click',{link_domain:a.hostname,link_url:h,page_path:location.pathname,transport_type:'beacon'});}});
+(function(){var s;try{s=localStorage.getItem('sws-consent');}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+if(s||(tz.indexOf('Europe/')!==0&&tz!=='Atlantic/Reykjavik'))return;var b=document.getElementById('consent');b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;try{localStorage.setItem('sws-consent',v);}catch(x){}gtag('consent','update',{analytics_storage:v});b.hidden=true;});})();
+</script>
 </body>
 </html>
