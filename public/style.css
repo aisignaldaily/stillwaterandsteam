@@ -74,7 +74,7 @@ h1,h2,h3{line-height:1.15}
 .outline-box > div{flex:1 1 380px;min-width:0}
 
 /* page + article */
-.page-head{padding:48px 0 24px}
+.page-head{padding-top:48px;padding-bottom:24px}
 .page-head h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.08}
 .crumbs{margin:0 0 20px;font-size:13px;color:var(--muted-2)}
 .crumbs a{color:var(--muted-2)}
