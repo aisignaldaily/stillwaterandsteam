@@ -8,7 +8,7 @@ Sources:
 
 Front matter: lines of "key: value" between two "---" lines at the top.
 Pages:  title, description, [path]  (index -> /, 404 -> /404.html, others -> /<slug>/)
-Guides: title, description, hub (saunas|cold-plunges|massage-chairs|contrast-therapy),
+Guides: title, description, hub (saunas|cold-plunges|hot-tubs|massage-chairs|contrast-therapy|red-light-therapy),
         type (Buying guide|Comparison|How-to|Deals|Review), date, updated, minutes, [draft: true]
 
 Placeholders usable in page bodies: {{guides:<hub>}} (cards for that hub, or "all"), {{latest:N}}.
@@ -23,7 +23,8 @@ OUT = ROOT / "public"
 SITE = "https://stillwaterandsteam.com"
 TEMPLATE = (ROOT / "templates" / "base.html").read_text()
 HUB_NAMES = {"saunas": "Saunas", "cold-plunges": "Cold plunges", "massage-chairs": "Massage chairs",
-             "contrast-therapy": "Contrast therapy"}
+             "contrast-therapy": "Contrast therapy", "hot-tubs": "Hot tubs",
+             "red-light-therapy": "Red light therapy"}
 
 
 def parse(path):
