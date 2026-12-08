@@ -136,7 +136,7 @@ Yes. Every cabin under $3,000 in our table runs on a standard 110–120V/15A out
 140°F at most. The controls on these cabins are capped at 140°F, with 118–132°F recommended by Golden Designs.
 
 **Are Costco infrared saunas good?**
-Costco's saunas are mostly Dynamic models made by Golden Designs, sold at $1,699.99–$2,699.99 with a 3-year limited member warranty. They are the same family of cabins sold elsewhere, usually at a fair street price.
+Costco's saunas are mostly Dynamic models made by Golden Designs, sold at $1,699.99–$2,699.99 with a 3-year limited member warranty. They are the same family of cabins sold elsewhere, usually at a fair street price. For the full trade-off on price, warranty, delivery and returns, see [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/).
 
 **Is full spectrum worth it under $3,000?**
 Only if you specifically want near-infrared elements; the Costco Santiago Full Spectrum adds two for about $800 more than a far-infrared-only Dynamic. Heat and warranty are the same.
@@ -149,6 +149,7 @@ About 20–25 cents a session, or $45–$80 a year, at average U.S. electricity 
 - [All sauna guides](/saunas/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Cold plunge guides](/cold-plunges/)
+- [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)
 - [How we review](/how-we-review/)
 
 ## Sources
