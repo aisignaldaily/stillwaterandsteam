@@ -1,5 +1,5 @@
 ---
-title: "Costco saunas and cold plunges vs buying direct: what you give up and what you save"
+title: Costco saunas and cold plunges vs buying direct: what you give up and what you save
 description: Costco vs buying a sauna or cold plunge direct, compared on price, warranty, delivery and return fees across 11 models, with the real dollar math on each.
 hub: cold-plunges
 type: Comparison
