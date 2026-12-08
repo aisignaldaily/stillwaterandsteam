@@ -1,6 +1,6 @@
 # Stillwater & Steam (stillwaterandsteam.com)
 
-Affiliate review site: home saunas, cold plunges, hot tubs, massage chairs, contrast therapy and (from Feb 2027) red light therapy devices. Owner: Raheel (raheelsohail@gmail.com, America/Chicago). Full strategy: Claude doc "High-Ticket Affiliate Marketing Strategy (AI-Driven)" (https://claude.ai/artifact/BecHAxMmC8h8fnaNp9Env4). Design reference: https://claude.ai/artifact/V2XLadsX2bu33Caw7jdx7S
+Affiliate review site: home saunas, cold plunges, hot tubs, massage chairs, contrast therapy and red light therapy devices. Owner: Raheel (raheelsohail@gmail.com, America/Chicago). Full strategy: Claude doc "High-Ticket Affiliate Marketing Strategy (AI-Driven)" (https://claude.ai/artifact/BecHAxMmC8h8fnaNp9Env4). Design reference: https://claude.ai/artifact/V2XLadsX2bu33Caw7jdx7S
 
 ## How the site works
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
@@ -22,5 +22,5 @@ Affiliate review site: home saunas, cold plunges, hot tubs, massage chairs, cont
 Question-style title and H2s; 2–3 sentence direct answer first; comparison table; "who it suits / who should skip it"; running-cost math; FAQ; 3–5 internal links; visible updated date; sources. 4 posts a week: Mon buying guide, Wed comparison, Fri how-to/routine, Sun deals/explainer/review.
 
 ## Affiliate programs (status)
-Hot tubs (added 2026-12-08): Aquavoss (8%), Western Tub and Pool (10%, Impact), other online hot tub sellers; hard-sided tubs sold only via local dealers pay nothing, so favour online, inflatable and plug-and-play brands. Red light therapy (from 2027-02-01): Mito Red Light (10% devices), PlatinumLED, Joovv, Hooga; write spec-based comparisons only (irradiance, panel size, wavelengths, EMF, price, warranty), never health-benefit claims; create src/pages/red-light-therapy.html (same layout as other hubs) with the first RLT guide and add it to the nav then.
+Hot tubs (added 2026-12-08): Aquavoss (8%), Western Tub and Pool (10%, Impact), other online hot tub sellers; hard-sided tubs sold only via local dealers pay nothing, so favour online, inflatable and plug-and-play brands. Red light therapy (added 2026-12-08): Mito Red Light (10% devices), PlatinumLED, Joovv, Hooga; write spec-based comparisons only (irradiance, panel size, wavelengths, EMF, price, warranty), never health-benefit claims.
 Launch priority: RecoSauna, Sweat Kingdom, Momentum98, Healing Sauna, Sunlighten, JNH Lifestyles, Plunge, Plunge Chill, Ice Barrel, Aquavoss, Sun Home, Heat Healer; massage chairs: Prime Massage Chairs, Human Touch, Osaki. Apply once 8–10 guides are live. Amazon only from month 2–3.
