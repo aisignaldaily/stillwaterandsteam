@@ -108,7 +108,7 @@ What that means for you: put the sauna on its own outlet if you can, budget 30 t
 
 ## How much does a budget infrared sauna cost to run?
 
-A 1,540–1,700W infrared sauna costs roughly **20 to 25 cents per session** to run at the U.S. average electricity price, or about **$45 to $80 a year**.
+A 1,540–1,700W infrared sauna costs roughly **20 to 25 cents per session** to run at the U.S. average electricity price, or about **$45 to $80 a year**. A hot tub kept at temperature costs far more, roughly $300 to $750 a year in electricity ([hot tub running cost math](/guides/hot-tub-cost-to-run-per-month/)).
 
 Our assumptions: 1.6 kW drawn at full power for a 45-minute session including warm-up (a worst case, since heaters cycle once hot) = 1.2 kWh per session. At the U.S. average residential price of 18.17 cents/kWh for September 2026 ([EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a)):
 

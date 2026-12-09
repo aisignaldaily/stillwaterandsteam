@@ -75,7 +75,7 @@ Assumptions: prices from the table; U.S. average residential electricity of 18.1
 
 **Warranty per year of coverage:** Costco Santiago $2,699.99 over 3 years of whole-unit coverage = about $900 per covered year. Retailer Santiago $3,299 over 5 years of heater coverage = about $660 per covered year on heaters, but only 1 year on the wood.
 
-**Running cost (same either way):** where you buy does not change the electricity bill. A chiller averaging 850W for 6 hours uses 5.1 kWh a day, about $0.93 a day or **$28 a month**. A 1,200W chiller on the same pattern costs about $1.31 a day or $40 a month. An infrared sauna like the Santiago uses about 1.7 kWh per hour session, roughly **31¢ a session**.
+**Running cost (same either way):** where you buy does not change the electricity bill. A chiller averaging 850W for 6 hours uses 5.1 kWh a day, about $0.93 a day or **$28 a month**. A 1,200W chiller on the same pattern costs about $1.31 a day or $40 a month. An infrared sauna like the Santiago uses about 1.7 kWh per hour session, roughly **31¢ a session**. For comparison, a hot tub kept hot all month costs about $25 to $65 in electricity ([how much a hot tub costs to run](/guides/hot-tub-cost-to-run-per-month/)).
 
 ## Who should buy at Costco, and who should skip it?
 
