@@ -90,7 +90,7 @@ The pattern: well-covered modern tubs land near our estimates. If your tub uses 
 
 No, not by much. The energy needed to keep water hot depends on heat loss, not on voltage. What 120V changes is speed. Hot Spring's convertible Hot Spot models drop from a 4,000 W heater to a 1,000 W heater on 115V ([TX spec sheet](https://www.hotspring.com/wp-content/uploads/2022/09/hot-spring-hot-spot-spec-sheets-tx-60-hz-en-es-fr-1.pdf)). Aqualife says its 120V tubs can take 24 to 48 hours to heat a fresh fill, against 6 to 12 hours on 240V ([Aqualife FAQ](https://assets.wfcdn.com/dm/document/c2f5e38e-16ff-402a-9a69-bd8867f7c6f6/aqualife%20by%20strong%20spas%20faqs.pdf)). Inflatables heat at about 2–3°F an hour ([Intex](https://manuals.plus/m/0c8cfe8a0ccb8883a4d2cc87f32d9215799edbe753b8aa9417b136d345bb5341), [Bestway](https://images.thdstatic.com/catalog/pdfImages/60/6054e1be-680a-4380-b59f-6a601676165f.pdf)).
 
-**Good for:** a 120V tub suits mild climates and short soaks, and it saves the cost of a 240V circuit. **Skip it if** you live where winters stay below freezing and you like long soaks. A small heater can fall behind with the cover off, and many 15A tubs can't run the heater and the jets at full power together. In that case, a well-insulated 240V tub from a local dealer may be the better buy, even though dealer-only brands earn us nothing. Browse more options on our [hot tubs hub](/hot-tubs/).
+**Good for:** a 120V tub suits mild climates and short soaks, and it saves the cost of a 240V circuit. **Skip it if** you live where winters stay below freezing and you like long soaks. A small heater can fall behind with the cover off, and many 15A tubs can't run the heater and the jets at full power together. In that case, a well-insulated 240V tub from a local dealer may be the better buy, even though dealer-only brands earn us nothing. We compare 13 120V models, with their circuit, heater and filled-weight specs, in our [best plug-and-play hot tubs guide](/guides/best-plug-and-play-hot-tubs/). Browse more options on our [hot tubs hub](/hot-tubs/).
 
 ## How can you lower your hot tub's running cost?
 
@@ -132,6 +132,7 @@ Not meaningfully. Both need about the same energy to stay hot; the 110V tub just
 
 ## Related
 
+- [What are the best plug-and-play hot tubs? 13 120V models compared](/guides/best-plug-and-play-hot-tubs/)
 - [All hot tub guides](/hot-tubs/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [What is the best infrared sauna under $3,000? 9 models compared](/guides/best-infrared-saunas-under-3000/) (a sauna session costs about 20–25¢ by comparison)
