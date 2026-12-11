@@ -15,3 +15,6 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Guide: winter heating time and running cost for plug-and-play and inflatable tubs.
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
+
+## Topic log
+- 2026-12-11 (Fri, red light): published "Red light therapy panel vs mask vs mat vs blanket: which should you buy?" (/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/). Phrasing from search results ("red light therapy mask vs panel", "red light therapy blanket vs panel"); autocomplete endpoints were blocked from the cloud run. Runner-ups for later Fridays: "best red light therapy panel under $500" (MitoMIN $249, Hooga HG300 $189, MitoPRO 300X $449 already sourced), "medical grade / FDA cleared red light panels: what the labels mean" (FDA registration page already sourced), "red light therapy panel vs infrared sauna".

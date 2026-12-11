@@ -87,7 +87,7 @@ The Serenity is the one budget cabin here that mixes ceramic and carbon heaters 
 Sam's Club sells two Maxxus cabins with red light and chromotherapy, both on a standard 110V/15A outlet with an 80–140° temperature range ([1-2 person](https://www.samsclub.com/ip/maxxus-infrared-1-2-person-sauna-red-light-6-carbon-heaters/13931671048), [2-person](https://www.samsclub.com/ip/Maxxus-Infrared-2-Person-Sauna-Red-Light-with-6-Carbon-Heaters/13649370769)). The 1-2 person lists 5 years on electrical and 1 year on the cabinet. The 2-person had 13 reviews, all 5 stars, when we read them; owners mostly mentioned 30-minute to 2-hour assembly, about 120°F within 15 to 20 minutes, and good shipping communication, but most had owned it only weeks ([Sam's Club reviews](https://www.samsclub.com/reviews/product/13649370769)).
 
 - **Good for:** Sam's members who want red light without paying full-spectrum prices.
-- **Skip it if:** you expect red light to do more than look pleasant; we make no claims about its effects.
+- **Skip it if:** you expect red light to do more than look pleasant; we make no claims about its effects. If red light is the main draw, compare standalone devices in our [red light panel vs mask vs mat vs blanket guide](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/).
 
 ## What do owners say about budget infrared saunas?
 
