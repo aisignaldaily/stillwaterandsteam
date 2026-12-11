@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sauna, Hot Tub and Cold Plunge Running Cost Calculator | Stillwater &amp; Steam</title>
+<meta name="description" content="How much does a sauna, hot tub or cold plunge add to your electric bill? Enter your power price and use to get a monthly and yearly cost.">
+<link rel="canonical" href="https://stillwaterandsteam.com/running-cost-calculator/">
+<meta property="og:title" content="Sauna, Hot Tub and Cold Plunge Running Cost Calculator | Stillwater &amp; Steam">
+<meta property="og:description" content="How much does a sauna, hot tub or cold plunge add to your electric bill? Enter your power price and use to get a monthly and yearly cost.">
+<meta property="og:url" content="https://stillwaterandsteam.com/running-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stillwater &amp; Steam">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{var c=localStorage.getItem('sws-consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
+gtag('js',new Date());gtag('config','G-MTJCE8DFMC');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTJCE8DFMC"></script>
+</head>
+<body>
+<div class="perks"><strong>Reader perks:</strong> some brands give extra savings when you shop through our links or use our reader codes. <a href="/deals/">See current deals</a></div>
+<div class="disclose">Independent and reader-supported. If you buy through our links we may earn a commission, at no extra cost to you. It never decides our rankings.</div>
+
+<header class="wrap site-header">
+<a class="brand" href="/" aria-label="Stillwater and Steam home">
+<svg aria-hidden="true" width="30" height="36" viewBox="0 0 30 36" fill="none" stroke="#4F6F68" stroke-width="1.6" stroke-linecap="round"><path d="M3 34V15a12 12 0 0 1 24 0v19"></path><path d="M3 34h24"></path><path d="M8 28h14"></path><path d="M11 23h8"></path><path d="M15 17c-1.6-1.6-1.6-3.2 0-4.8s1.6-3.2 0-4.8"></path></svg>
+<span>Stillwater &amp; Steam</span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="/saunas/">Saunas</a><a href="/cold-plunges/">Cold plunges</a><a href="/hot-tubs/">Hot tubs</a><a href="/red-light-therapy/">Red light</a><a href="/massage-chairs/">Massage chairs</a><a href="/contrast-therapy/">Contrast therapy</a><a href="/guides/">Guides</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a>
+</nav>
+</header>
+
+<main>
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Running cost</p>
+<h1>How much will a sauna, hot tub or cold plunge add to my electric bill?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick what you own or plan to buy, set your electricity price, and see the monthly and yearly cost. Defaults come from our guides and EIA price data; change any of them to match your model.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc" id="rc">
+<div class="calc-grid">
+<div><label for="rc-type">What are you running?</label>
+<select id="rc-type"><option value="ir">Infrared sauna (2-person cabin)</option><option value="trad">Traditional sauna (electric heater)</option><option value="tub">Hot tub (covered, hard-sided)</option><option value="plunge">Cold plunge with chiller</option></select></div>
+<div><label for="rc-rate">Electricity price (cents per kWh)</label>
+<select id="rc-rateset"><option value="18.17">U.S. average: 18.17¢</option><option value="14.74">Florida: 14.74¢</option><option value="15.91">Texas: 15.91¢</option><option value="19.14">Illinois: 19.14¢</option><option value="28.42">New York: 28.42¢</option><option value="30.86">California: 30.86¢</option><option value="30.97">Massachusetts: 30.97¢</option><option value="custom">Enter my own</option></select>
+<input id="rc-rate" type="number" step="0.01" min="0" value="18.17" style="margin-top:8px" aria-label="Cents per kWh">
+<div class="hint">EIA residential averages, September 2026. Your bill shows your real rate.</div></div>
+</div>
+<div class="calc-grid" id="rc-session" style="margin-top:16px">
+<div><label for="rc-kw">Heater power (kW)</label><input id="rc-kw" type="number" step="0.1" min="0" value="1.6"><div class="hint" id="rc-kw-hint">Typical 2-person infrared cabin. Check the label or spec sheet.</div></div>
+<div><label for="rc-min">Minutes per session, including warm-up</label><input id="rc-min" type="number" min="0" value="45"><div class="hint">Heaters cycle once hot, so this is a worst case.</div></div>
+<div><label for="rc-week">Sessions per week</label><input id="rc-week" type="number" min="0" value="4"></div>
+</div>
+<div class="calc-grid" id="rc-monthly" style="margin-top:16px;display:none">
+<div><label for="rc-kwh">kWh per month</label><input id="rc-kwh" type="number" min="0" value="180"><div class="hint" id="rc-kwh-hint">About 180 kWh in a mild month and 350 in a month averaging 20°F, from our hot tub cost guide.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="rc-o-kwh">–</b><span>kWh per month</span></div>
+<div><b id="rc-o-month">–</b><span>per month</span></div>
+<div><b id="rc-o-year">–</b><span>per year</span></div>
+</div>
+<p class="calc-note" id="rc-note"></p>
+</div>
+
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Saunas:</strong> kW × hours per session × sessions per week × 52 ÷ 12 gives kWh per month. The cabins in our <a href="/guides/best-infrared-saunas-under-3000/">under-$3,000 guide</a> draw about 1.5 to 1.6 kW. For a traditional sauna, use the kW rating on your heater; the 6 kW default is only an example.</li>
+<li><strong>Hot tubs:</strong> the bill depends mostly on climate and the cover, so enter kWh per month. Our <a href="/guides/hot-tub-cost-to-run-per-month/">hot tub running cost guide</a> explains the 180 and 350 kWh figures and lists each model's legal standby cap.</li>
+<li><strong>Cold plunges:</strong> enter your chiller's running watts and the hours it runs each day. Chillers run longer in warm rooms and in summer. Brands rarely publish measured use, so the default is an example, not a measurement.</li>
+<li>Chemicals, filters and water are not included.</li>
+</ul>
+<p>Prices: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a">EIA Electric Power Monthly, Table 5.6.A</a> (September 2026 data). Talk to your doctor before using heat or cold therapy if you have a health condition.</p>
+<h2>Related guides</h2>
+<ul>
+<li><a href="/guides/best-infrared-saunas-under-3000/">Best infrared saunas under $3,000</a></li>
+<li><a href="/guides/best-plug-and-play-hot-tubs/">Best plug-and-play hot tubs</a></li>
+<li><a href="/sauna-payback-calculator/">Home sauna vs spa visits payback calculator</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var presets={ir:{kw:1.6,min:45,week:4,hint:"Typical 2-person infrared cabin. Check the label or spec sheet."},
+trad:{kw:6,min:60,week:3,hint:"Example only. Enter the kW rating on your heater."},
+plunge:{kw:0.7,min:480,week:7,hint:"Example: a 0.7 kW chiller running 8 hours a day. Enter your chiller's watts and run time."}};
+function money(x){return "$"+(x<100?x.toFixed(2):Math.round(x).toLocaleString())}
+function calc(){
+ var t=$("rc-type").value, rate=parseFloat($("rc-rate").value)||0, kwh;
+ if(t==="tub"){kwh=parseFloat($("rc-kwh").value)||0}
+ else{var kw=parseFloat($("rc-kw").value)||0,min=parseFloat($("rc-min").value)||0,wk=parseFloat($("rc-week").value)||0;kwh=kw*(min/60)*wk*52/12}
+ var m=kwh*rate/100;
+ $("rc-o-kwh").textContent=Math.round(kwh).toLocaleString();
+ $("rc-o-month").textContent=money(m);
+ $("rc-o-year").textContent=money(m*12);
+ $("rc-note").textContent="Estimate only. Real use varies with room temperature, insulation, cover condition and how you use it.";
+}
+function setType(){
+ var t=$("rc-type").value;
+ $("rc-session").style.display=t==="tub"?"none":"grid";
+ $("rc-monthly").style.display=t==="tub"?"grid":"none";
+ if(presets[t]){$("rc-kw").value=presets[t].kw;$("rc-min").value=presets[t].min;$("rc-week").value=presets[t].week;$("rc-kw-hint").textContent=presets[t].hint}
+ calc();
+}
+$("rc-type").addEventListener("change",setType);
+$("rc-rateset").addEventListener("change",function(){if(this.value!=="custom"){$("rc-rate").value=this.value}calc()});
+["rc-rate","rc-kw","rc-min","rc-week","rc-kwh"].forEach(function(i){$(i).addEventListener("input",calc)});
+setType();
+})();
+</script>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-cols">
+<div style="flex:1 1 320px;min-width:0">
+<p style="margin:0 0 12px;font-family:var(--serif);font-size:26px;color:var(--ground);font-weight:600">Stillwater &amp; Steam</p>
+<p style="margin:0;line-height:1.7;max-width:380px">Stillwater &amp; Steam is reader-supported. When you buy through links on our site, we may earn an affiliate commission. It never changes which products we recommend.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:56px">
+<div class="col"><span class="foot-title">Explore</span><a href="/saunas/">Saunas</a><a href="/cold-plunges/">Cold plunges</a><a href="/hot-tubs/">Hot tubs</a><a href="/red-light-therapy/">Red light therapy</a><a href="/massage-chairs/">Massage chairs</a><a href="/contrast-therapy/">Contrast therapy</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a></div>
+<div class="col"><span class="foot-title">About</span><a href="/about/">About us</a><a href="/how-we-review/">How we review</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div>
+</div>
+</div>
+<p class="copy">© 2026 Stillwater &amp; Steam · Information only, not medical advice.</p>
+</div>
+</footer>
+<div id="consent" class="consent" hidden>
+<p>We use Google Analytics cookies to see which guides are useful. <a href="/privacy/">Privacy policy</a></p>
+<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied" class="ghost">Decline</button>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('/go/')===0){gtag('event','affiliate_click',{brand:h.split('/')[2]||'',link_url:h,page_path:location.pathname,transport_type:'beacon'});}
+else if(/^https?:/.test(h)&&a.hostname!==location.hostname&&a.closest('.prose')){gtag('event','brand_link_click',{link_domain:a.hostname,link_url:h,page_path:location.pathname,transport_type:'beacon'});}});
+(function(){var s;try{s=localStorage.getItem('sws-consent');}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+if(s||(tz.indexOf('Europe/')!==0&&tz!=='Atlantic/Reykjavik'))return;var b=document.getElementById('consent');b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;try{localStorage.setItem('sws-consent',v);}catch(x){}gtag('consent','update',{analytics_storage:v});b.hidden=true;});})();
+</script>
+</body>
+</html>

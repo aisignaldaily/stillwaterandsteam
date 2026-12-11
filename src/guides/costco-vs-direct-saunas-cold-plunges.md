@@ -122,6 +122,7 @@ Costco for the lowest price and easy returns; direct for premium chillers, publi
 
 ## Related
 
+- [Home sauna vs spa visits payback calculator](/sauna-payback-calculator/)
 - [What is the best infrared sauna under $3,000? 9 models compared](/guides/best-infrared-saunas-under-3000/)
 - [All cold plunge guides](/cold-plunges/)
 - [All sauna guides](/saunas/)

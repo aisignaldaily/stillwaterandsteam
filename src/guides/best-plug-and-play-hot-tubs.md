@@ -139,6 +139,7 @@ Yes with the cover on and short soaks, but a 1 kW heater spends about 40% of its
 
 ## Related
 
+- [Hot tub running cost calculator](/running-cost-calculator/)
 - [How much does a hot tub cost to run per month?](/guides/hot-tub-cost-to-run-per-month/)
 - [All hot tub guides](/hot-tubs/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)

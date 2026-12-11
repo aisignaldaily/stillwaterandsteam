@@ -1,0 +1,63 @@
+---
+title: Home Sauna vs Spa Visits Payback Calculator | Stillwater & Steam
+description: Does a home sauna pay for itself? Compare the purchase, setup and electricity with what you pay for spa visits or day passes, and see the break-even point.
+---
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Sauna payback</p>
+<h1>Does a home sauna pay for itself compared with spa visits?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter what the sauna costs to buy and set up, and what you pay now for a sauna session, spa visit or gym day pass. The calculator shows how many months until the home sauna costs less, and the 5-year difference. Money only: it makes no health claims.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="sp-price">Sauna price ($)</label><input id="sp-price" type="number" min="0" value="2200"><div class="hint">Example. Budget 2-person infrared cabins in our guide cost about $1,700 to $2,900.</div></div>
+<div><label for="sp-setup">Delivery, electrician or install ($)</label><input id="sp-setup" type="number" min="0" value="0"><div class="hint">Most plug-in cabins need only a dedicated outlet. Add an electrician's quote if you need a new circuit.</div></div>
+<div><label for="sp-kw">Heater power (kW)</label><input id="sp-kw" type="number" step="0.1" min="0" value="1.6"></div>
+<div><label for="sp-min">Minutes per session, including warm-up</label><input id="sp-min" type="number" min="0" value="45"></div>
+<div><label for="sp-week">Sessions per week</label><input id="sp-week" type="number" min="0" step="0.5" value="3"></div>
+<div><label for="sp-rate">Electricity price (cents per kWh)</label><input id="sp-rate" type="number" step="0.01" min="0" value="18.17"><div class="hint">U.S. average, EIA, September 2026.</div></div>
+<div><label for="sp-visit">What one outside session costs you now ($)</label><input id="sp-visit" type="number" min="0" value="30"><div class="hint">Example only. Enter your local spa, sauna or day-pass price. Use 0 if you would not pay for visits.</div></div>
+<div><label for="sp-member">Or a monthly membership you would drop ($)</label><input id="sp-member" type="number" min="0" value="0"><div class="hint">If you pay monthly instead of per visit, enter it here and set the visit price to 0.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="sp-o-run">–</b><span>home running cost per year</span></div>
+<div><b id="sp-o-out">–</b><span>outside sessions per year</span></div>
+<div><b id="sp-o-pay">–</b><span>to break even</span></div>
+<div><b id="sp-o-5">–</b><span>5-year difference</span></div>
+</div>
+<p class="calc-note" id="sp-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Home cost:</strong> purchase plus setup, then electricity: kW × hours per session × sessions per week × 52 × your price per kWh.</li>
+<li><strong>Outside cost:</strong> price per session × sessions per week × 52, plus 12 months of any membership you would cancel.</li>
+<li><strong>Break-even:</strong> purchase and setup ÷ the yearly saving. If the home sauna doesn't save money each year, it never breaks even on cost alone.</li>
+<li>Not included: resale value, repairs after the warranty, and the time and travel you save. The <a href="/running-cost-calculator/">running cost calculator</a> covers electricity in more detail.</li>
+</ul>
+<p>Electricity price: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a">EIA Table 5.6.A</a>. Talk to your doctor before regular sauna use if you have a health condition.</p>
+<h2>Related guides</h2>
+<ul>
+<li><a href="/guides/best-infrared-saunas-under-3000/">Best infrared saunas under $3,000</a></li>
+<li><a href="/guides/costco-vs-direct-saunas-cold-plunges/">Costco vs direct-brand saunas and cold plunges</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function v(i){return parseFloat($(i).value)||0}
+function money(x){var n=Math.round(Math.abs(x));return (x<0?"−$":"$")+n.toLocaleString()}
+function calc(){
+ var up=v("sp-price")+v("sp-setup");
+ var run=v("sp-kw")*(v("sp-min")/60)*v("sp-week")*52*v("sp-rate")/100;
+ var out=v("sp-visit")*v("sp-week")*52+v("sp-member")*12;
+ var save=out-run;
+ $("sp-o-run").textContent=money(run);
+ $("sp-o-out").textContent=money(out);
+ if(save<=0){$("sp-o-pay").textContent="Never";$("sp-note").textContent="At these numbers the home sauna costs more each year than outside sessions, so it doesn't pay back on cost alone."}
+ else{var mo=up/save*12;$("sp-o-pay").textContent=mo<1?"Under 1 month":(mo<120?Math.ceil(mo)+" months":Math.round(mo/12)+" years");$("sp-note").textContent="Saving about "+money(save)+" a year after the purchase. Estimate only."}
+ $("sp-o-5").textContent=money(out*5-(up+run*5));
+}
+["sp-price","sp-setup","sp-kw","sp-min","sp-week","sp-rate","sp-visit","sp-member"].forEach(function(i){$(i).addEventListener("input",calc)});
+calc();
+})();
+</script>

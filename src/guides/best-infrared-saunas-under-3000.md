@@ -146,6 +146,8 @@ About 20–25 cents a session, or $45–$80 a year, at average U.S. electricity 
 
 ## Related
 
+- [Running cost calculator](/running-cost-calculator/)
+- [Home sauna vs spa visits payback calculator](/sauna-payback-calculator/)
 - [All sauna guides](/saunas/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Cold plunge guides](/cold-plunges/)

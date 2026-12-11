@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Sauna vs Spa Visits Payback Calculator | Stillwater &amp; Steam</title>
+<meta name="description" content="Does a home sauna pay for itself? Compare the purchase, setup and electricity with what you pay for spa visits or day passes, and see the break-even point.">
+<link rel="canonical" href="https://stillwaterandsteam.com/sauna-payback-calculator/">
+<meta property="og:title" content="Home Sauna vs Spa Visits Payback Calculator | Stillwater &amp; Steam">
+<meta property="og:description" content="Does a home sauna pay for itself? Compare the purchase, setup and electricity with what you pay for spa visits or day passes, and see the break-even point.">
+<meta property="og:url" content="https://stillwaterandsteam.com/sauna-payback-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stillwater &amp; Steam">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{var c=localStorage.getItem('sws-consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
+gtag('js',new Date());gtag('config','G-MTJCE8DFMC');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTJCE8DFMC"></script>
+</head>
+<body>
+<div class="perks"><strong>Reader perks:</strong> some brands give extra savings when you shop through our links or use our reader codes. <a href="/deals/">See current deals</a></div>
+<div class="disclose">Independent and reader-supported. If you buy through our links we may earn a commission, at no extra cost to you. It never decides our rankings.</div>
+
+<header class="wrap site-header">
+<a class="brand" href="/" aria-label="Stillwater and Steam home">
+<svg aria-hidden="true" width="30" height="36" viewBox="0 0 30 36" fill="none" stroke="#4F6F68" stroke-width="1.6" stroke-linecap="round"><path d="M3 34V15a12 12 0 0 1 24 0v19"></path><path d="M3 34h24"></path><path d="M8 28h14"></path><path d="M11 23h8"></path><path d="M15 17c-1.6-1.6-1.6-3.2 0-4.8s1.6-3.2 0-4.8"></path></svg>
+<span>Stillwater &amp; Steam</span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="/saunas/">Saunas</a><a href="/cold-plunges/">Cold plunges</a><a href="/hot-tubs/">Hot tubs</a><a href="/red-light-therapy/">Red light</a><a href="/massage-chairs/">Massage chairs</a><a href="/contrast-therapy/">Contrast therapy</a><a href="/guides/">Guides</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a>
+</nav>
+</header>
+
+<main>
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Sauna payback</p>
+<h1>Does a home sauna pay for itself compared with spa visits?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Enter what the sauna costs to buy and set up, and what you pay now for a sauna session, spa visit or gym day pass. The calculator shows how many months until the home sauna costs less, and the 5-year difference. Money only: it makes no health claims.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="sp-price">Sauna price ($)</label><input id="sp-price" type="number" min="0" value="2200"><div class="hint">Example. Budget 2-person infrared cabins in our guide cost about $1,700 to $2,900.</div></div>
+<div><label for="sp-setup">Delivery, electrician or install ($)</label><input id="sp-setup" type="number" min="0" value="0"><div class="hint">Most plug-in cabins need only a dedicated outlet. Add an electrician's quote if you need a new circuit.</div></div>
+<div><label for="sp-kw">Heater power (kW)</label><input id="sp-kw" type="number" step="0.1" min="0" value="1.6"></div>
+<div><label for="sp-min">Minutes per session, including warm-up</label><input id="sp-min" type="number" min="0" value="45"></div>
+<div><label for="sp-week">Sessions per week</label><input id="sp-week" type="number" min="0" step="0.5" value="3"></div>
+<div><label for="sp-rate">Electricity price (cents per kWh)</label><input id="sp-rate" type="number" step="0.01" min="0" value="18.17"><div class="hint">U.S. average, EIA, September 2026.</div></div>
+<div><label for="sp-visit">What one outside session costs you now ($)</label><input id="sp-visit" type="number" min="0" value="30"><div class="hint">Example only. Enter your local spa, sauna or day-pass price. Use 0 if you would not pay for visits.</div></div>
+<div><label for="sp-member">Or a monthly membership you would drop ($)</label><input id="sp-member" type="number" min="0" value="0"><div class="hint">If you pay monthly instead of per visit, enter it here and set the visit price to 0.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="sp-o-run">–</b><span>home running cost per year</span></div>
+<div><b id="sp-o-out">–</b><span>outside sessions per year</span></div>
+<div><b id="sp-o-pay">–</b><span>to break even</span></div>
+<div><b id="sp-o-5">–</b><span>5-year difference</span></div>
+</div>
+<p class="calc-note" id="sp-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Home cost:</strong> purchase plus setup, then electricity: kW × hours per session × sessions per week × 52 × your price per kWh.</li>
+<li><strong>Outside cost:</strong> price per session × sessions per week × 52, plus 12 months of any membership you would cancel.</li>
+<li><strong>Break-even:</strong> purchase and setup ÷ the yearly saving. If the home sauna doesn't save money each year, it never breaks even on cost alone.</li>
+<li>Not included: resale value, repairs after the warranty, and the time and travel you save. The <a href="/running-cost-calculator/">running cost calculator</a> covers electricity in more detail.</li>
+</ul>
+<p>Electricity price: <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a">EIA Table 5.6.A</a>. Talk to your doctor before regular sauna use if you have a health condition.</p>
+<h2>Related guides</h2>
+<ul>
+<li><a href="/guides/best-infrared-saunas-under-3000/">Best infrared saunas under $3,000</a></li>
+<li><a href="/guides/costco-vs-direct-saunas-cold-plunges/">Costco vs direct-brand saunas and cold plunges</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function v(i){return parseFloat($(i).value)||0}
+function money(x){var n=Math.round(Math.abs(x));return (x<0?"−$":"$")+n.toLocaleString()}
+function calc(){
+ var up=v("sp-price")+v("sp-setup");
+ var run=v("sp-kw")*(v("sp-min")/60)*v("sp-week")*52*v("sp-rate")/100;
+ var out=v("sp-visit")*v("sp-week")*52+v("sp-member")*12;
+ var save=out-run;
+ $("sp-o-run").textContent=money(run);
+ $("sp-o-out").textContent=money(out);
+ if(save<=0){$("sp-o-pay").textContent="Never";$("sp-note").textContent="At these numbers the home sauna costs more each year than outside sessions, so it doesn't pay back on cost alone."}
+ else{var mo=up/save*12;$("sp-o-pay").textContent=mo<1?"Under 1 month":(mo<120?Math.ceil(mo)+" months":Math.round(mo/12)+" years");$("sp-note").textContent="Saving about "+money(save)+" a year after the purchase. Estimate only."}
+ $("sp-o-5").textContent=money(out*5-(up+run*5));
+}
+["sp-price","sp-setup","sp-kw","sp-min","sp-week","sp-rate","sp-visit","sp-member"].forEach(function(i){$(i).addEventListener("input",calc)});
+calc();
+})();
+</script>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-cols">
+<div style="flex:1 1 320px;min-width:0">
+<p style="margin:0 0 12px;font-family:var(--serif);font-size:26px;color:var(--ground);font-weight:600">Stillwater &amp; Steam</p>
+<p style="margin:0;line-height:1.7;max-width:380px">Stillwater &amp; Steam is reader-supported. When you buy through links on our site, we may earn an affiliate commission. It never changes which products we recommend.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:56px">
+<div class="col"><span class="foot-title">Explore</span><a href="/saunas/">Saunas</a><a href="/cold-plunges/">Cold plunges</a><a href="/hot-tubs/">Hot tubs</a><a href="/red-light-therapy/">Red light therapy</a><a href="/massage-chairs/">Massage chairs</a><a href="/contrast-therapy/">Contrast therapy</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a></div>
+<div class="col"><span class="foot-title">About</span><a href="/about/">About us</a><a href="/how-we-review/">How we review</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div>
+</div>
+</div>
+<p class="copy">© 2026 Stillwater &amp; Steam · Information only, not medical advice.</p>
+</div>
+</footer>
+<div id="consent" class="consent" hidden>
+<p>We use Google Analytics cookies to see which guides are useful. <a href="/privacy/">Privacy policy</a></p>
+<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied" class="ghost">Decline</button>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('/go/')===0){gtag('event','affiliate_click',{brand:h.split('/')[2]||'',link_url:h,page_path:location.pathname,transport_type:'beacon'});}
+else if(/^https?:/.test(h)&&a.hostname!==location.hostname&&a.closest('.prose')){gtag('event','brand_link_click',{link_domain:a.hostname,link_url:h,page_path:location.pathname,transport_type:'beacon'});}});
+(function(){var s;try{s=localStorage.getItem('sws-consent');}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+if(s||(tz.indexOf('Europe/')!==0&&tz!=='Atlantic/Reykjavik'))return;var b=document.getElementById('consent');b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;try{localStorage.setItem('sws-consent',v);}catch(x){}gtag('consent','update',{analytics_storage:v});b.hidden=true;});})();
+</script>
+</body>
+</html>

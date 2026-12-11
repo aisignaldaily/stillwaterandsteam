@@ -132,6 +132,7 @@ Not meaningfully. Both need about the same energy to stay hot; the 110V tub just
 
 ## Related
 
+- [Running cost calculator: hot tubs, saunas and cold plunges](/running-cost-calculator/)
 - [What are the best plug-and-play hot tubs? 13 120V models compared](/guides/best-plug-and-play-hot-tubs/)
 - [All hot tub guides](/hot-tubs/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
