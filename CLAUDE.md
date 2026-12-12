@@ -19,7 +19,7 @@ Affiliate review site: home saunas, cold plunges, hot tubs, massage chairs, cont
 - Discount codes only if provided by the brand or network. Never offer cashback or rebates from our commission.
 
 ## SEO / AEO checklist for every guide
-Question-style title and H2s; 2–3 sentence direct answer first; comparison table; "who it suits / who should skip it"; running-cost math; FAQ; 3–5 internal links; visible updated date; sources. 4 posts a week: Mon buying guide, Wed comparison, Fri how-to/routine, Sun deals/explainer/review.
+Question-style title and H2s; 2–3 sentence direct answer first; comparison table; who it suits and who should skip it (format varies per the Voice section); running-cost math; FAQ; 3–5 internal links; visible updated date; sources. 4 posts a week: Mon buying guide, Wed comparison, Fri how-to/routine, Sun deals/explainer/review.
 
 ## Affiliate programs (status)
 Hot tubs (added 2026-12-08): Aquavoss (8%), Western Tub and Pool (10%, Impact), other online hot tub sellers; hard-sided tubs sold only via local dealers pay nothing, so favour online, inflatable and plug-and-play brands. Red light therapy (added 2026-12-08): Mito Red Light (10% devices), PlatinumLED, Joovv, Hooga; write spec-based comparisons only (irradiance, panel size, wavelengths, EMF, price, warranty), never health-benefit claims.
