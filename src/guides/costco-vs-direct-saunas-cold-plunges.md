@@ -87,7 +87,7 @@ Assumptions: prices from the table; U.S. average residential electricity of 18.1
 **Skip Costco and buy direct (or from a specialty dealer) if:**
 - You want a specific premium model: Plunge, Ice Barrel, Sun Home, Sunlighten and similar brands are not sold there.
 - You want in-home placement or white-glove setup.
-- You want a cold plunge with published chiller specs, a filtration system you can service, and a brand you can call directly.
+- You want a cold plunge with published chiller specs, a filtration system you can service, and a brand you can call directly. Compare what each brand's warranty actually covers in [which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
 - You need a sauna for outdoors: the Dynamic warranty is void outdoors, so look at an outdoor-rated barrel instead ([saunas hub](/saunas/)).
 
 **A cheaper option than both:** if you just want to try cold water, a plain tub with bagged ice for a few months costs far less than any chiller and tells you whether you will keep it up. See our [cold plunge guides](/cold-plunges/) for the options.
@@ -122,6 +122,7 @@ Costco for the lowest price and easy returns; direct for premium chillers, publi
 
 ## Related
 
+- [Which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
 - [Home sauna vs spa visits payback calculator](/sauna-payback-calculator/)
 - [What is the best infrared sauna under $3,000? 9 models compared](/guides/best-infrared-saunas-under-3000/)
 - [All cold plunge guides](/cold-plunges/)
