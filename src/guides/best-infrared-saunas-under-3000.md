@@ -8,7 +8,7 @@ updated: 2026-12-07
 minutes: 11
 ---
 
-**The short answer:** for most people, the best infrared sauna under $3,000 is a 2-person carbon-panel cabin from JNH Lifestyles or Golden Designs (the company behind the Dynamic and Maxxus brands) bought at street price, which today runs about $1,700 to $2,900. Every model we found in this price range plugs into a standard 120V/15A outlet and tops out at 140°F, so the real differences are warranty, near-infrared extras, bench space and where you buy it.
+For most people, the best infrared sauna under $3,000 is a 2-person carbon-panel cabin from JNH Lifestyles or Golden Designs (the company behind the Dynamic and Maxxus brands) bought at street price, which today runs about $1,700 to $2,900. Every model we found in this price range plugs into a standard 120V/15A outlet and tops out at 140°F, so the real differences are warranty, near-infrared extras, bench space and where you buy it.
 
 *Researched from specs, prices and owner feedback; we have not tested these saunas in person. Prices and specs were checked on the brands' and retailers' own pages on December 7, 2026 unless a row says otherwise. Prices on these cabins change weekly, so confirm before you buy.*
 
@@ -17,10 +17,10 @@ minutes: 11
 The best infrared sauna under $3,000 depends on whether you care most about price, warranty or extras:
 
 - **Best value from a brand site:** [JNH Lifestyles Joyous 2-Person](https://www.jnhlifestyles.com/joyous-2-person-infrared-sauna/), $1,899 on sale plus $249 freight. Seven carbon heaters, 1,540W, normal outlet.
-- **Best warranty in the budget tier:** Golden Designs' Dynamic and Maxxus cabins carry 5 years on heaters and electronics (1 year on wood) when bought direct, versus 1 year standard at JNH.
-- **Best near-infrared option under $3,000:** Dynamic Santiago Full Spectrum 2-Person at Costco, $2,699.99, with two near-IR elements added to five far-IR panels.
-- **Best with red light at a warehouse club:** Maxxus 2-Person with red light at Sam's Club, $2,099.
-- **Cheapest decent cabin:** Dynamic Gracia 1-2 person at Costco, $1,699.99.
+- Best warranty in the budget tier: Golden Designs' Dynamic and Maxxus cabins carry 5 years on heaters and electronics (1 year on wood) when bought direct, versus 1 year standard at JNH.
+- Best near-infrared option under $3,000: Dynamic Santiago Full Spectrum 2-Person at Costco, $2,699.99, with two near-IR elements added to five far-IR panels.
+- Best with red light at a warehouse club: Maxxus 2-Person with red light at Sam's Club, $2,099.
+- Cheapest decent cabin: Dynamic Gracia 1-2 person at Costco, $1,699.99.
 
 ## How do budget infrared saunas compare? (original data table)
 
@@ -44,9 +44,9 @@ The table below compares 9 cabins under or near $3,000, plus one premium model f
 
 **What the table shows:**
 
-1. **Every budget cabin runs on 120V/15A and caps at 140°F.** That is a safety limit built into the controls, not a defect. If you want 170°F+ heat, you want a traditional sauna instead (see our [saunas hub](/saunas/)).
-2. **List prices are mostly fiction.** Golden Designs lists the Santiago at $3,999 and sells it for $1,899; Costco sells similar Dynamic models for $1,699.99 to $2,699.99. Never pay a Dynamic or Maxxus "regular" price.
-3. **Stepping up to around $5,000+ buys you mainly warranty and build.** The Sun Home Solstice 2 adds a 7-year warranty and more heaters but also needs a dedicated 20A circuit, which can mean an electrician visit.
+1. Every budget cabin runs on 120V/15A and caps at 140°F. That is a safety limit built into the controls, not a defect. If you want 170°F+ heat, you want a traditional sauna instead (see our [saunas hub](/saunas/)).
+2. List prices are mostly fiction. Golden Designs lists the Santiago at $3,999 and sells it for $1,899; Costco sells similar Dynamic models for $1,699.99 to $2,699.99. Never pay a Dynamic or Maxxus "regular" price.
+3. Stepping up to around $5,000+ buys you mainly warranty and build. The Sun Home Solstice 2 adds a 7-year warranty and more heaters but also needs a dedicated 20A circuit, which can mean an electrician visit.
 
 ## JNH Lifestyles Joyous 2-Person ($1,899 + $249 freight)
 
@@ -55,7 +55,7 @@ The Joyous 2-Person is the cleanest "buy direct, plug in" option under $2,200 de
 The catch is warranty: 1 year on heaters and electronics and 1 year on wood, with 2- or 3-year coverage sold as an add-on. JNH's store rating is strong, 4.97 stars across 905 reviews on ResellerRatings ([ResellerRatings](https://www.resellerratings.com/amp/store/jnhlifestyles/page/8)). Its sister model, the Joyous Flex, has the same heater layout and 1,540W, and JNH's FAQ cites independent testing at an average of 0.32 mG from the heater center ([JNH Flex](https://jnhlifestyles.com/all-saunas/far-infrared-saunas/joyous-flex-2-person-ultra-low-emf-far-infrared-sauna)); its price was not shown on the page when we checked.
 
 - **Good for:** buyers who want a known brand, a calf heater (many budget cabins skip it) and a normal outlet.
-- **Skip it if:** a long warranty matters to you; the Golden Designs models cover heaters for 5 years.
+- Skip it if: a long warranty matters to you; the Golden Designs models cover heaters for 5 years.
 
 ## Dynamic Santiago Low EMF ($1,899 direct, when in stock)
 
@@ -64,7 +64,7 @@ The Santiago is Golden Designs' best-priced 2-person cabin when it is in stock, 
 Buying direct gets Golden Designs' warranty: 5 years on heating elements and electronics and 1 year on the wood, and placing an indoor model outdoors voids it ([warranty PDF](https://cdn.shopify.com/s/files/1/0017/5407/1104/files/Golden_Designs_sauna_warranty.pdf)). It was marked sold out on December 7, 2026.
 
 - **Good for:** the best warranty-per-dollar if you can catch it in stock.
-- **Skip it if:** you need it this month; check Costco's Dynamic models instead.
+- Skip it if: you need it this month; check Costco's Dynamic models instead.
 
 ## Costco's Dynamic models ($1,699.99 to $2,699.99)
 
@@ -73,21 +73,21 @@ Costco is the honest default for many buyers: it sells the same Golden Designs-m
 The Santiago Full Spectrum is the one to look at if you want near-infrared: it pairs five near-zero-EMF far-infrared panels with two near-IR elements, draws 1,700W on 120V/15A, and measures 46 × 40 × 75 inches outside and 42 × 36 × 68 inside ([Costco](https://www.costco.com/p/-/dynamic-santiago-2-person-full-spectrum-infrared-indoor-sauna/4000348956)).
 
 - **Good for:** Costco members who value easy returns over a brand-direct relationship.
-- **Skip it if:** you want the full 5-year heater warranty in writing; Costco's sheet does not spell out which parts its 3 years cover.
+- Skip it if: you want the full 5-year heater warranty in writing; Costco's sheet does not spell out which parts its 3 years cover.
 
 ## Maxxus Serenity Dual Tech ($2,899 direct, when in stock)
 
 The Serenity is the one budget cabin here that mixes ceramic and carbon heaters (six total) ([Golden Designs](https://goldendesigninc.com/products/maxxus-serenity-dual-tech-2-person-low-emf-far-infrared-sauna-canadian-hemlock)). It is 48 × 40 × 75 inches outside, 44 × 36 × 68 inside, 275 lb, on 120V/15A with a dedicated outlet recommended. It was sold out direct when we checked.
 
 - **Good for:** people who want a slightly wider cabin and ceramic heaters without leaving the budget tier.
-- **Skip it if:** you are price-first; the $1,000 extra over a Santiago buys little you can measure.
+- Skip it if: you are price-first; the $1,000 extra over a Santiago buys little you can measure.
 
 ## Maxxus red light cabins at Sam's Club ($1,799 to $2,099)
 
 Sam's Club sells two Maxxus cabins with red light and chromotherapy, both on a standard 110V/15A outlet with an 80–140° temperature range ([1-2 person](https://www.samsclub.com/ip/maxxus-infrared-1-2-person-sauna-red-light-6-carbon-heaters/13931671048), [2-person](https://www.samsclub.com/ip/Maxxus-Infrared-2-Person-Sauna-Red-Light-with-6-Carbon-Heaters/13649370769)). The 1-2 person lists 5 years on electrical and 1 year on the cabinet. The 2-person had 13 reviews, all 5 stars, when we read them; owners mostly mentioned 30-minute to 2-hour assembly, about 120°F within 15 to 20 minutes, and good shipping communication, but most had owned it only weeks ([Sam's Club reviews](https://www.samsclub.com/reviews/product/13649370769)).
 
 - **Good for:** Sam's members who want red light without paying full-spectrum prices.
-- **Skip it if:** you expect red light to do more than look pleasant; we make no claims about its effects. If red light is the main draw, compare standalone devices in our [red light panel vs mask vs mat vs blanket guide](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/).
+- Skip it if: you expect red light to do more than look pleasant; we make no claims about its effects. If red light is the main draw, compare standalone devices in our [red light panel vs mask vs mat vs blanket guide](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/).
 
 ## What do owners say about budget infrared saunas?
 
@@ -99,7 +99,7 @@ What that means for you: put the sauna on its own outlet if you can, budget 30 t
 
 **It suits you if** you want 20-to-30-minute warm sessions a few times a week, have a spare corner about 4 × 3.5 feet with an outlet, and would rather spend $2,000 than $6,000.
 
-**Skip it and look elsewhere if:**
+Skip it and look elsewhere if:
 
 - You want real heat and steam (160–195°F): budget infrared caps at 140°F. A traditional heater needs 240V, which changes the budget.
 - You are taller than about 6'2": interior heights around 68 inches mean sitting, not standing, and taller bench room matters.
@@ -108,7 +108,7 @@ What that means for you: put the sauna on its own outlet if you can, budget 30 t
 
 ## How much does a budget infrared sauna cost to run?
 
-A 1,540–1,700W infrared sauna costs roughly **20 to 25 cents per session** to run at the U.S. average electricity price, or about **$45 to $80 a year**. A hot tub kept at temperature costs far more, roughly $300 to $750 a year in electricity ([hot tub running cost math](/guides/hot-tub-cost-to-run-per-month/)).
+A 1,540–1,700W infrared sauna costs roughly **20 to 25 cents per session** to run at the U.S. average electricity price, or about $45 to $80 a year. A hot tub kept at temperature costs far more, roughly $300 to $750 a year in electricity ([hot tub running cost math](/guides/hot-tub-cost-to-run-per-month/)).
 
 Our assumptions: 1.6 kW drawn at full power for a 45-minute session including warm-up (a worst case, since heaters cycle once hot) = 1.2 kWh per session. At the U.S. average residential price of 18.17 cents/kWh for September 2026 ([EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a)):
 

@@ -8,11 +8,11 @@ updated: 2026-12-11
 minutes: 11
 ---
 
-**The short answer:** buy a **mask ($199 to $499)** if you only want light on your face and want something hands-free and cordless. Buy a **panel ($189 to $1,699)** if you want to cover your face, chest, back or legs from one device that sits 6 to 24 inches away. Buy a **mat or blanket ($999 to $1,199)** if you want the most surface for the money and are happy lying on or inside it. A **wrap or belt (about $359)** covers one area, such as a knee or your lower back. Panels are the only format that let you choose a distance, and the only ones whose makers publish EMF readings and power draw.
+Buy a **mask ($199 to $499)** if you only want light on your face and want something hands-free and cordless. Buy a panel ($189 to $1,699) if you want to cover your face, chest, back or legs from one device that sits 6 to 24 inches away. Buy a mat or blanket ($999 to $1,199) if you want the most surface for the money and are happy lying on or inside it. A wrap or belt (about $359) covers one area, such as a knee or your lower back. Panels are the only format that let you choose a distance, and the only ones whose makers publish EMF readings and power draw.
 
-*Researched from specs, prices and owner feedback; we have not tested these devices. Every price and spec below comes from the maker's or an authorized retailer's page, checked on December 11, 2026. Irradiance figures are **the makers' own claims**, not our measurements. Nothing here is a health claim: we compare hardware, not results.*
+*Researched from specs, prices and owner feedback; we have not tested these devices. Every price and spec below comes from the maker's or an authorized retailer's page, checked on December 11, 2026. Irradiance figures are the makers' own claims, not our measurements. Nothing here is a health claim: we compare hardware, not results.*
 
-**Price check (Dec 11, 2026):** the cheapest device in our table is the Hooga HG300 panel at $189 on Hooga's store. The cheapest mask is the Hooga face mask at $199 (Recovery for Athletes). Omnilux had the Contour Face at $315, down from $395. Several Mito prices were shown with an auto-applied "EARLYBLACK" code. We have no discount codes of our own.
+Price check (Dec 11, 2026): the cheapest device in our table is the Hooga HG300 panel at $189 on Hooga's store. The cheapest mask is the Hooga face mask at $199 (Recovery for Athletes). Omnilux had the Contour Face at $315, down from $395. Several Mito prices were shown with an auto-applied "EARLYBLACK" code. We have no discount codes of our own.
 
 ## Panel vs mask vs mat vs blanket: the main differences
 
@@ -58,50 +58,50 @@ We built this table from each maker's spec page. It puts panels, masks, mats, bl
 
 **What the table shows:**
 
-1. **Mats and blankets buy the most surface.** At $0.67 to $0.79 per square inch, the MitoMAT and Hooga Pod cost a fifth to a seventh as much per square inch as the panels. The trade-off: they only reach skin that touches them, and the makers publish less (no power draw from Hooga, no EMF figure from either).
-2. **Panels publish the most.** Mito and PlatinumLED list watts, amps and EMF readings at a stated distance. Mito, PlatinumLED and Joovv all give 2 to 3 year warranties, against 1 year for most masks, mats and wraps.
-3. **Masks vary more than any other format.** Prices run from $199 to $499, wavelengths from two to four bands, and the makers describe output in three different ways (mW/cm² at the surface, an approximate mW/cm², or joules per session).
-4. **Irradiance claims are not comparable across brands.** Some give a distance, some say "at surface", some give none. Even one brand's two meters disagree by more than 2×. Use these numbers to compare models within one brand, not across brands.
+1. Mats and blankets buy the most surface. At $0.67 to $0.79 per square inch, the MitoMAT and Hooga Pod cost a fifth to a seventh as much per square inch as the panels. The trade-off: they only reach skin that touches them, and the makers publish less (no power draw from Hooga, no EMF figure from either).
+2. Panels publish the most. Mito and PlatinumLED list watts, amps and EMF readings at a stated distance. Mito, PlatinumLED and Joovv all give 2 to 3 year warranties, against 1 year for most masks, mats and wraps.
+3. Masks vary more than any other format. Prices run from $199 to $499, wavelengths from two to four bands, and the makers describe output in three different ways (mW/cm² at the surface, an approximate mW/cm², or joules per session).
+4. Irradiance claims are not comparable across brands. Some give a distance, some say "at surface", some give none. Even one brand's two meters disagree by more than 2×. Use these numbers to compare models within one brand, not across brands.
 
 ## Red light panels: good for, skip it if
 
 A panel is a flat array of LEDs, from a 12 × 9 inch MitoMIN ($249) to a 10 × 43 inch MitoPRO 1500X ($1,299), that you stand or sit in front of at 6 to 24 inches. Bigger panels can be linked or mounted on a door or stand; Mito sells a floor stand for $199. PlatinumLED suggests about 8 to 14 inches for body areas and 16 to 24 inches for the face.
 
 - **Good for:** covering the face, chest, back or legs with one device; buyers who want published EMF and power figures and a 2 to 3 year warranty.
-- **Skip it if:** you only care about your face, have no wall or floor space for a 3-foot panel, or won't stand still for each session.
+- Skip it if: you only care about your face, have no wall or floor space for a 3-foot panel, or won't stand still for each session.
 
 ## Red light masks: good for, skip it if
 
 A mask sits directly on your face, runs on a battery and lets you move around during a session. The three in our table cost $199 (Hooga), $315 (Omnilux, on sale) and $499 (MitoGLOW). Omnilux and Mito both say their masks are FDA cleared for full-face wrinkles; Hooga's page makes no FDA statement. Dermatologists quoted by [TODAY](https://www.today.com/shop/red-light-therapy-mask-vs-panel-rcna343126) put mask output at roughly 5 to 25 mW/cm² on average against 40 to 60 for panels, and one noted that panels "require more effort in terms of setup and positioning."
 
 - **Good for:** face-only use, small homes, travel, and people who want to read or walk around during a session.
-- **Skip it if:** you want your neck, chest or body covered too (only Hooga's $289 combo adds a neck piece), or you want a warranty longer than 1 to 2 years.
+- Skip it if: you want your neck, chest or body covered too (only Hooga's $289 combo adds a neck piece), or you want a warranty longer than 1 to 2 years.
 
 ## Red light mats and blankets: good for, skip it if
 
-A mat is a flexible LED pad you lie on or drape over yourself; a blanket like the Hooga Pod has LEDs on both halves (945 on the back, 855 on the front) and zips into a sleeping-bag shape. The MitoMAT is 62 × 24 inches with 1,280 LEDs and draws 97 W; the Hooga Pod is 63 × 24 inches with 1,800 LEDs. PlatinumLED, which sells panels and not blankets, argues that blankets "can get hot" and only reach skin touching the diodes ([PlatinumLED](https://platinumtherapylights.com/blogs/news/red-light-therapy-blankets-do-they-work)); keep in mind that is a competitor's view.
+A mat is a flexible LED pad you lie on or drape over yourself; a blanket like the Hooga Pod has LEDs on both halves (945 on the back, 855 on the front) and zips into a sleeping-bag shape. The MitoMAT is 62 × 24 inches with 1,280 LEDs and draws 97 W; the Hooga Pod is 63 × 24 inches with 1,800 LEDs. PlatinumLED, which sells panels and not blankets, argues that blankets "can get hot" and only reach skin touching the diodes ([PlatinumLED](https://platinumtherapylights.com/blogs/news/red-light-therapy-blankets-do-they-work)). That's a competitor talking, so weigh it accordingly.
 
 - **Good for:** back and leg coverage at the lowest price per square inch, and people who would rather lie down than stand.
-- **Skip it if:** you want your face covered (lying face-down on a mat isn't practical), dislike feeling warm and enclosed, or want published EMF and power numbers.
+- Skip it if: you want your face covered (lying face-down on a mat isn't practical), dislike feeling warm and enclosed, or want published EMF and power numbers.
 
 ## Red light wraps and belts: good for, skip it if
 
 A wrap straps around one area. The Hooga belt is 51 × 7 inches with 405 triple-chip LEDs, draws 25 W and runs about 150 minutes on its 15,000 mAh battery, for $359.
 
 - **Good for:** one spot, such as a knee, shoulder or lower back, while you sit or move around.
-- **Skip it if:** you want more than one area covered; a small panel costs less and reaches further.
+- Skip it if: you want more than one area covered; a small panel costs less and reaches further.
 
 ## What does red light therapy cost to run?
 
 Electricity is a rounding error: **about $0.40 to $4 a year** for every device in our table at five sessions a week. The purchase price is the real cost.
 
-- **Assumptions:** 5 sessions a week (260 a year); 15 minutes for panels, 20 minutes for mats and wraps; power at the U.S. average of 18.17¢ per kWh; full rated power the whole time (so these are upper limits).
-- **PlatinumLED BioMax 600 (350 W):** 0.35 kW × 0.25 h × 260 = 22.8 kWh, about **$4.13 a year**.
-- **Joovv Solo 3.0 (250 VA rated):** at most 16.3 kWh, about **$2.95 a year**.
-- **MitoMIN 2.0 (85 W):** 5.5 kWh, about **$1.00 a year**.
-- **Mito MitoMAT (97 W, 20 min):** 8.4 kWh, about **$1.53 a year**.
-- **Hooga belt (25 W, 20 min):** 2.2 kWh, about **$0.39 a year**.
-- **Masks:** recharging a 3,000–5,200 mAh battery uses a few cents of power a year.
+- Assumptions: 5 sessions a week (260 a year); 15 minutes for panels, 20 minutes for mats and wraps; power at the U.S. average of 18.17¢ per kWh; full rated power the whole time (so these are upper limits).
+- PlatinumLED BioMax 600 (350 W): 0.35 kW × 0.25 h × 260 = 22.8 kWh, about $4.13 a year.
+- Joovv Solo 3.0 (250 VA rated): at most 16.3 kWh, about $2.95 a year.
+- MitoMIN 2.0 (85 W): 5.5 kWh, about $1.00 a year.
+- Mito MitoMAT (97 W, 20 min): 8.4 kWh, about $1.53 a year.
+- Hooga belt (25 W, 20 min): 2.2 kWh, about $0.39 a year.
+- Masks: recharging a 3,000–5,200 mAh battery uses a few cents of power a year.
 
 Over five years, a $659 BioMax 300 (180 W) costs about $670 all-in; a $315 mask costs about $315. If you want to estimate a sauna or hot tub alongside it, try our [running-cost calculator](/running-cost-calculator/).
 
@@ -111,7 +111,7 @@ Over five years, a $659 BioMax 300 (180 W) costs about $670 all-in; a $315 mask 
 
 ## Who should buy which?
 
-**Buy a mask** if your interest is your face only and you value a cordless, hands-free routine. **Buy a panel** if you want one device for face and body and care about warranty length and published specs; a small panel like the MitoMIN ($249) or Hooga HG300 ($189) costs less than most masks. **Buy a mat or blanket** if you mainly want your back and legs covered and price per square inch matters most. **Skip all of them** if you are buying in hope of a specific medical result: talk to your doctor or dermatologist first, because we can't tell you what any device will do.
+**Buy a mask** if your interest is your face only and you value a cordless, hands-free routine. Buy a panel if you want one device for face and body and care about warranty length and published specs; a small panel like the MitoMIN ($249) or Hooga HG300 ($189) costs less than most masks. Buy a mat or blanket if you mainly want your back and legs covered and price per square inch matters most. Skip all of them if you are buying in hope of a specific medical result: talk to your doctor or dermatologist first, because we can't tell you what any device will do.
 
 If you also want heat, see our [best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/), which includes cabins with built-in red light, and the [saunas hub](/saunas/). For pairing heat and cold, see [contrast therapy](/contrast-therapy/).
 

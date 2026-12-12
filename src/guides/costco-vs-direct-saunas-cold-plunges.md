@@ -8,7 +8,7 @@ updated: 2026-12-08
 minutes: 10
 ---
 
-**The short answer:** buying a sauna or cold plunge at Costco usually saves you a few hundred dollars versus the same brand's street price elsewhere (about $600 on the one sauna we could match model for model) and swaps a 25% restocking fee for Costco's satisfaction guarantee. What you give up is choice and service: Costco sells a narrow, mostly budget lineup, often under Costco-only model names, delivers to the curb with no setup, and sends you to the manufacturer for warranty help. If you want a premium plunge or sauna (Plunge, Ice Barrel, Sun Home, Sunlighten), you can only buy it direct or from specialty dealers anyway.
+Buying a sauna or cold plunge at Costco usually saves you a few hundred dollars versus the same brand's street price elsewhere (about $600 on the one sauna we could match model for model) and swaps a 25% restocking fee for Costco's satisfaction guarantee. What you give up is choice and service: Costco sells a narrow, mostly budget lineup, often under Costco-only model names, delivers to the curb with no setup, and sends you to the manufacturer for warranty help. If you want a premium plunge or sauna (Plunge, Ice Barrel, Sun Home, Sunlighten), you can only buy it direct or from specialty dealers anyway.
 
 *Researched from specs, prices and owner feedback; we have not bought from either channel for this guide. Brand pages were checked on December 8, 2026. Costco's product pages do not show prices to automated checkers, so Costco prices come from Costco price trackers and deal posts, each dated in the table. Confirm the price on Costco.com before you buy.*
 
@@ -38,44 +38,44 @@ We compiled this from each brand's or Costco's own product, warranty and return 
 
 **What the table shows:**
 
-1. **Costco's price edge is real but modest.** On the one exact match, Costco was $599 under specialty retailers. The maker's own "regular" price is not a useful benchmark.
-2. **Warranty is a trade, not a loss.** Costco's Dynamic warranty is 3 years on everything, including the wood; buying elsewhere gets 5 years on heaters but only 1 on wood. Pick based on which part you worry about.
-3. **Returns are where Costco wins clearly.** Direct premium brands charge 25% to take a unit back. Costco's product pages point to its satisfaction guarantee and list no restocking fee.
-4. **The premium tier is not at Costco.** Plunge, Ice Barrel and Sun Home sell direct or through specialty stores, so for those the question is moot.
+1. Costco's price edge is real but modest. On the one exact match, Costco was $599 under specialty retailers. The maker's own "regular" price is not a useful benchmark.
+2. Warranty is a trade, not a loss. Costco's Dynamic warranty is 3 years on everything, including the wood; buying elsewhere gets 5 years on heaters but only 1 on wood. Pick based on which part you worry about.
+3. Returns are where Costco wins clearly. Direct premium brands charge 25% to take a unit back. Costco's product pages point to its satisfaction guarantee and list no restocking fee.
+4. The premium tier is not at Costco. Plunge, Ice Barrel and Sun Home sell direct or through specialty stores, so for those the question is moot.
 
 ## What do you give up buying a sauna or cold plunge at Costco?
 
 You give up four things: model choice, setup help, direct warranty support and detailed specs.
 
 - **Choice.** Costco's U.S. site listed 33 saunas on November 2, 2026, almost all from two makers: Golden Designs (Dynamic) for infrared and Almost Heaven for traditional and barrel saunas ([tracker](https://costcoguides.com/costco-sauna/)). Its cold plunge range is mostly LifeTrend and Coldture. You will not find Sunlighten, Sun Home, Plunge or Ice Barrel.
-- **Costco-only model names.** The Almost Heaven Aurora at Costco carries model number COSAUR3PRU ([Costco](https://www.costco.com/p/-/4000375007)), a name we did not find in Almost Heaven's own lineup. That makes price-matching against the brand's site hard, which is common for warehouse-club exclusives.
-- **Setup.** Costco sauna deliveries are curbside with a signature, and the Santiago page states that drivers do not unpack or set up the unit ([Costco](https://www.costco.com/p/-/dynamic-santiago-2-person-full-spectrum-infrared-indoor-sauna/4000348956)). The Santiago ships as 370 lb in two boxes, so plan for two people and a dolly. Plunge, by contrast, offers free in-home placement in its core delivery zones ([Plunge](https://plunge.com/products/plunge-all-in-test)).
-- **Warranty contact.** Costco's plunge and sauna pages say to contact Costco or the manufacturer for warranty details rather than listing terms. The Dynamic warranty has a catch worth knowing: you must mail the warranty card with a receipt copy within 60 days, or the warranty is void, and it covers indoor use only ([Costco warranty PDF](https://www.costco.com/wcsstore/CostcoUSBCCatalogAssetStore/Attachment/3YearWarranty.pdf)).
-- **Specs.** Costco pages for the LifeTrend and Coldture plunges omit chiller horsepower and power draw. Coldture's own site lists 850W average draw for its Water Chiller Pro; we could not confirm the Costco unit uses the same chiller (the Costco page lists heating to 105°F versus 104°F on Coldture's site).
+- Costco-only model names. The Almost Heaven Aurora at Costco carries model number COSAUR3PRU ([Costco](https://www.costco.com/p/-/4000375007)), a name we did not find in Almost Heaven's own lineup. That makes price-matching against the brand's site hard, which is common for warehouse-club exclusives.
+- Setup. Costco sauna deliveries are curbside with a signature, and the Santiago page states that drivers do not unpack or set up the unit ([Costco](https://www.costco.com/p/-/dynamic-santiago-2-person-full-spectrum-infrared-indoor-sauna/4000348956)). The Santiago ships as 370 lb in two boxes, so plan for two people and a dolly. Plunge, by contrast, offers free in-home placement in its core delivery zones ([Plunge](https://plunge.com/products/plunge-all-in-test)).
+- Warranty contact. Costco's plunge and sauna pages say to contact Costco or the manufacturer for warranty details rather than listing terms. The Dynamic warranty has a catch worth knowing: you must mail the warranty card with a receipt copy within 60 days, or the warranty is void, and it covers indoor use only ([Costco warranty PDF](https://www.costco.com/wcsstore/CostcoUSBCCatalogAssetStore/Attachment/3YearWarranty.pdf)).
+- Specs. Costco pages for the LifeTrend and Coldture plunges omit chiller horsepower and power draw. Coldture's own site lists 850W average draw for its Water Chiller Pro; we could not confirm the Costco unit uses the same chiller (the Costco page lists heating to 105°F versus 104°F on Coldture's site).
 
 ## What do you save buying at Costco?
 
 You save some money up front, much more if you need to return it, and a little more with an Executive membership.
 
 - **Purchase price:** about $600 on the Santiago Full Spectrum versus specialty retailers.
-- **Return risk:** no restocking fee listed versus 25% at Plunge and Sun Home (see the math below). Costco's guarantee does have exceptions; electronics and major appliances such as refrigerators and washers have a 90-day window ([Money, Nov 8, 2026](https://money.com/costco-return-policy-exceptions/)). Costco does not say on these pages whether saunas fall into that group, so ask before you buy and keep the packaging plan in mind: a 370 lb sauna is not something you carry to the returns counter.
-- **Executive reward:** Executive membership costs $130 a year and pays 2% back on qualifying purchases, capped at $1,250 a year ([Costco](https://www.costco.com/f/-/executive-rewards)). On a $2,699.99 sauna that is $54. A Gold Star membership is $65 a year ([NerdWallet](https://www.nerdwallet.com/finance/learn/how-much-is-a-costco-membership)), so the membership fee eats most of a small saving if you would not otherwise be a member.
-- **Financing:** Costco offers Affirm on orders over $500. Almost Heaven and others offer Affirm direct as well, so this is not a Costco-only perk.
+- Return risk: no restocking fee listed versus 25% at Plunge and Sun Home (see the math below). Costco's guarantee does have exceptions; electronics and major appliances such as refrigerators and washers have a 90-day window ([Money, Nov 8, 2026](https://money.com/costco-return-policy-exceptions/)). Costco does not say on these pages whether saunas fall into that group, so ask before you buy and keep the packaging plan in mind: a 370 lb sauna is not something you carry to the returns counter.
+- Executive reward: Executive membership costs $130 a year and pays 2% back on qualifying purchases, capped at $1,250 a year ([Costco](https://www.costco.com/f/-/executive-rewards)). On a $2,699.99 sauna that is $54. A Gold Star membership is $65 a year ([NerdWallet](https://www.nerdwallet.com/finance/learn/how-much-is-a-costco-membership)), so the membership fee eats most of a small saving if you would not otherwise be a member.
+- Financing: Costco offers Affirm on orders over $500. Almost Heaven and others offer Affirm direct as well, so this is not a Costco-only perk.
 
 ## The dollar math: Costco vs direct
 
 Assumptions: prices from the table; U.S. average residential electricity of 18.17¢/kWh (September 2026, [EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a)); a chiller that runs 6 hours a day on average (it varies a lot with room temperature and how cold you set it).
 
-**Price gap on the same sauna:** $3,299 − $2,699.99 = **$599 saved** at Costco. Add $54 back for Executive members.
+**Price gap on the same sauna:** $3,299 − $2,699.99 = $599 saved at Costco. Add $54 back for Executive members.
 
-**Cost of changing your mind:**
-- Plunge All-In: 25% × $6,990 = **$1,747.50** restocking fee.
-- Sun Home Solstice 2: 25% × $5,599 = **$1,399.75**, plus shipping both ways, and only if the crate is unopened.
+Cost of changing your mind:
+- Plunge All-In: 25% × $6,990 = $1,747.50 restocking fee.
+- Sun Home Solstice 2: 25% × $5,599 = $1,399.75, plus shipping both ways, and only if the crate is unopened.
 - Costco: no restocking fee listed on its product pages; confirm pickup terms for freight items.
 
-**Warranty per year of coverage:** Costco Santiago $2,699.99 over 3 years of whole-unit coverage = about $900 per covered year. Retailer Santiago $3,299 over 5 years of heater coverage = about $660 per covered year on heaters, but only 1 year on the wood.
+Warranty per year of coverage: Costco Santiago $2,699.99 over 3 years of whole-unit coverage = about $900 per covered year. Retailer Santiago $3,299 over 5 years of heater coverage = about $660 per covered year on heaters, but only 1 year on the wood.
 
-**Running cost (same either way):** where you buy does not change the electricity bill. A chiller averaging 850W for 6 hours uses 5.1 kWh a day, about $0.93 a day or **$28 a month**. A 1,200W chiller on the same pattern costs about $1.31 a day or $40 a month. An infrared sauna like the Santiago uses about 1.7 kWh per hour session, roughly **31¢ a session**. For comparison, a hot tub kept hot all month costs about $25 to $65 in electricity ([how much a hot tub costs to run](/guides/hot-tub-cost-to-run-per-month/)).
+Running cost (same either way): where you buy does not change the electricity bill. A chiller averaging 850W for 6 hours uses 5.1 kWh a day, about $0.93 a day or $28 a month. A 1,200W chiller on the same pattern costs about $1.31 a day or $40 a month. An infrared sauna like the Santiago uses about 1.7 kWh per hour session, roughly 31¢ a session. For comparison, a hot tub kept hot all month costs about $25 to $65 in electricity ([how much a hot tub costs to run](/guides/hot-tub-cost-to-run-per-month/)).
 
 ## Who should buy at Costco, and who should skip it?
 
@@ -84,13 +84,13 @@ Assumptions: prices from the table; U.S. average residential electricity of 18.1
 - You are unsure you will use it and want the lowest-cost way out.
 - You are already a member, especially Executive.
 
-**Skip Costco and buy direct (or from a specialty dealer) if:**
+Skip Costco and buy direct (or from a specialty dealer) if:
 - You want a specific premium model: Plunge, Ice Barrel, Sun Home, Sunlighten and similar brands are not sold there.
 - You want in-home placement or white-glove setup.
 - You want a cold plunge with published chiller specs, a filtration system you can service, and a brand you can call directly. Compare what each brand's warranty actually covers in [which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
 - You need a sauna for outdoors: the Dynamic warranty is void outdoors, so look at an outdoor-rated barrel instead ([saunas hub](/saunas/)).
 
-**A cheaper option than both:** if you just want to try cold water, a plain tub with bagged ice for a few months costs far less than any chiller and tells you whether you will keep it up. See our [cold plunge guides](/cold-plunges/) for the options.
+A cheaper option than both: if you just want to try cold water, a plain tub with bagged ice for a few months costs far less than any chiller and tells you whether you will keep it up. See our [cold plunge guides](/cold-plunges/) for the options.
 
 ## What do owners say about Costco saunas and plunges?
 

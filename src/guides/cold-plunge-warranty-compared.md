@@ -8,11 +8,11 @@ updated: 2026-12-11
 minutes: 12
 ---
 
-**The short answer:** on paper, **Renu Therapy's Cold Stoic 2.0** has the strongest cold plunge warranty we found: 5 years on every part except the chiller, a chiller extension to 5 years you can buy within 364 days, and up to $50 an hour (2 hours max) toward a local technician. **Ice Barrel** (lifetime on the barrel) and **LIT Method** (5 years on the tub) cover the tub well. But at every brand we checked, the **chiller gets 1 year as standard**, and the chiller is the part owners most often report failing. The fine print that voids coverage (freezing, filter changes, clearance, app updates, adding ice) matters as much as the number of years.
+On paper, **Renu Therapy's Cold Stoic 2.0** has the strongest cold plunge warranty we found: 5 years on every part except the chiller, a chiller extension to 5 years you can buy within 364 days, and up to $50 an hour (2 hours max) toward a local technician. Ice Barrel (lifetime on the barrel) and LIT Method (5 years on the tub) cover the tub well. But at every brand we checked, the chiller gets 1 year as standard, and the chiller is the part owners most often report failing. The fine print that voids coverage (freezing, filter changes, clearance, app updates, adding ice) matters as much as the number of years.
 
 *Researched from warranty documents, spec pages, prices and owner feedback; we have not tested these plunges. Every term below comes from the maker's own warranty or product page (or an authorized retailer where noted), checked on December 11, 2026. Several makers' pages contradict themselves; we say so where they do. Warranties change, so read the current document before you buy.*
 
-**Price check (Dec 11, 2026):** the cheapest complete tub-plus-chiller in our table is the **Sun Home Cold Plunge Vertical at $3,799** (regular $3,899) on Sun Home's site. Plunge's All-In Gen 2 was $6,990 (regular $9,990) and its current offer adds a free 2-year Extend protection plan. We have no discount codes of our own.
+Price check (Dec 11, 2026): the cheapest complete tub-plus-chiller in our table is the Sun Home Cold Plunge Vertical at $3,799 (regular $3,899) on Sun Home's site. Plunge's All-In Gen 2 was $6,990 (regular $9,990) and its current offer adds a free 2-year Extend protection plan. We have no discount codes of our own.
 
 ![Bar chart of tub vs chiller warranty years. Ice Barrel 500: lifetime barrel, 1-year chiller. LIT Method Stealth: 5-year tub, 1-year chiller. Renu Cold Stoic 2.0: 5 years, 1-year chiller. Plunge All-In, Sun Home Vertical, Coldture Classic and Cryospring: 1 year tub and 1 year chiller.](/img/cold-plunge-warranty-compared-tub-vs-chiller.png)
 
@@ -24,9 +24,9 @@ minutes: 12
 
 Which one is "best" depends on what you are protecting against:
 
-- **Tub cracks and leaks:** Ice Barrel (limited lifetime on the barrel), LIT Method and Renu (5 years).
-- **Chiller failure:** none is strong. All are 1 year as standard. Renu sells an extension to 5 years; Plunge's current offer includes a 2-year Extend plan; Sun Home sells 3- and 5-year extended coverage, according to Sun Home's own blog.
-- **Who does the repair:** Plunge covers labour on covered defects. Renu, Cryospring, Coldture and Arctic Warriors mostly expect you to fit the parts yourself, with phone or video help.
+- Tub cracks and leaks: Ice Barrel (limited lifetime on the barrel), LIT Method and Renu (5 years).
+- Chiller failure: none is strong. All are 1 year as standard. Renu sells an extension to 5 years; Plunge's current offer includes a 2-year Extend plan; Sun Home sells 3- and 5-year extended coverage, according to Sun Home's own blog.
+- Who does the repair: Plunge covers labour on covered defects. Renu, Cryospring, Coldture and Arctic Warriors mostly expect you to fit the parts yourself, with phone or video help.
 
 ## 12 cold plunges and chillers compared on warranty (original data)
 
@@ -47,21 +47,21 @@ We built this table from each maker's warranty document and product page. "Labou
 | Arctic Warriors chiller | Not checked | n/a | 1 yr | Parts and repair instructions sent to you | Not stated | Not stated | [Warranty](https://arctic-warriors---cold-plunge-therapy.gorgias.help/en-US/warranty-policy-437134) |
 | BlueCube (stainless) | Quote | 5 yr (water loss) | Unclear: the 2024 warranty table doesn't line up | Parts and labour by a BlueCube-approved local tech; travel fee may apply | Not stated | Not stated | [Warranty PDF](https://cdn.shopify.com/s/files/1/0589/2885/7259/files/BlueCube_Warranty_-_2024.pdf) |
 
-Two patterns stand out. First, **long tub warranties don't extend to the chiller** anywhere we looked. Second, **"labour" rarely means a technician at your door**. Most brands ship a part and send instructions; Plunge, Renu and BlueCube describe paying a local technician, each with conditions.
+Two patterns stand out. First, **long tub warranties don't extend to the chiller** anywhere we looked. Second, "labour" rarely means a technician at your door. Most brands ship a part and send instructions; Plunge, Renu and BlueCube describe paying a local technician, each with conditions.
 
 ## What voids a cold plunge warranty?
 
 **Freezing is the most common reason a cold plunge warranty won't pay: every brand that addresses it excludes freeze damage, and Plunge, LIT and Cryospring require you to drain the unit when it's below 32°F.** After freezing, the rules buyers most often miss are these:
 
-- **Filter changes on a schedule.** Plunge: at least every 30 days. LIT Method: every 3 to 4 weeks.
-- **App and firmware.** Plunge says not connecting the Pro Chiller to its app with firmware updated voids the chiller warranty. LIT lists missed firmware updates too.
-- **Adding ice.** Plunge (All-In) and LIT exclude damage from adding ice to a tub with a running chiller.
-- **Power cuts.** Plunge and LIT require you to drain the unit after a power outage longer than one hour.
-- **Run time.** LIT's warranty excludes running the chiller more than 18 hours a day or leaving it on overnight. Plunge's setup page says the opposite for its own units: run it 24/7.
-- **Clearance and cords.** Plunge excludes damage from too little clearance (16 inches fan-to-wall) and from extension cords. Ice Barrel and Redwood ask for 3 feet around or behind the chiller.
-- **Water.** Plunge says not to fill with well water unless it has been through an ion-exchange filter. Every brand excludes poor water chemistry and unapproved cleaners.
-- **Electrical.** Sun Home requires a dedicated GFCI outlet installed by a licensed electrician. Cryospring voids the warranty if the GFCI is removed or bypassed.
-- **Commercial use.** Every residential warranty we read excludes it.
+- Filter changes on a schedule. Plunge: at least every 30 days. LIT Method: every 3 to 4 weeks.
+- App and firmware. Plunge says not connecting the Pro Chiller to its app with firmware updated voids the chiller warranty. LIT lists missed firmware updates too.
+- Adding ice. Plunge (All-In) and LIT exclude damage from adding ice to a tub with a running chiller.
+- Power cuts. Plunge and LIT require you to drain the unit after a power outage longer than one hour.
+- Run time. LIT's warranty excludes running the chiller more than 18 hours a day or leaving it on overnight. Plunge's setup page says the opposite for its own units: run it 24/7.
+- Clearance and cords. Plunge excludes damage from too little clearance (16 inches fan-to-wall) and from extension cords. Ice Barrel and Redwood ask for 3 feet around or behind the chiller.
+- Water. Plunge says not to fill with well water unless it has been through an ion-exchange filter. Every brand excludes poor water chemistry and unapproved cleaners.
+- Electrical. Sun Home requires a dedicated GFCI outlet installed by a licensed electrician. Cryospring voids the warranty if the GFCI is removed or bypassed.
+- Commercial use. Every residential warranty we read excludes it.
 
 If you live where winters freeze and want the plunge outside, this list is the real buying decision. A chiller rated only to 35°F (Redwood's standard chiller) or one that must be drained below 32°F needs a garage, a heated room, or a plan to winterize it.
 
@@ -69,21 +69,21 @@ If you live where winters freeze and want the plunge outside, this list is the r
 
 **Only Plunge's residential warranty says covered repairs include labour at no charge; most other brands send parts and expect you to fit them.** Here is what each document says:
 
-- **Plunge:** parts and labour free for covered defects; you give access and may pay the technician's travel mileage. If the unit goes to a repair shop, you pay removal and reinstallation. Hawaii and Alaska technician costs are excluded.
-- **Renu Therapy:** "most repairs are done by the customer." If you can't, Renu pays up to $50 an hour for up to 2 hours to an approved local provider. Rural travel fees are yours.
-- **BlueCube:** no charge for parts or labour if a BlueCube-approved service agent does it, but you find a local pool and spa tech and get them approved first. Travel fees aren't covered.
-- **Sun Home:** the online warranty page says labour and shipping are included for 90 days from delivery; the manual says parts only. Ask in writing before you buy.
-- **Cryospring:** labour not covered.
-- **Arctic Warriors:** replacement parts with repair instructions, or a replacement unit.
-- **Coldture and Ice Barrel:** labour not mentioned. Coldture excludes removal and reinstallation costs; Ice Barrel excludes shipping.
+- Plunge: parts and labour free for covered defects; you give access and may pay the technician's travel mileage. If the unit goes to a repair shop, you pay removal and reinstallation. Hawaii and Alaska technician costs are excluded.
+- Renu Therapy: "most repairs are done by the customer." If you can't, Renu pays up to $50 an hour for up to 2 hours to an approved local provider. Rural travel fees are yours.
+- BlueCube: no charge for parts or labour if a BlueCube-approved service agent does it, but you find a local pool and spa tech and get them approved first. Travel fees aren't covered.
+- Sun Home: the online warranty page says labour and shipping are included for 90 days from delivery; the manual says parts only. Ask in writing before you buy.
+- Cryospring: labour not covered.
+- Arctic Warriors: replacement parts with repair instructions, or a replacement unit.
+- Coldture and Ice Barrel: labour not mentioned. Coldture excludes removal and reinstallation costs; Ice Barrel excludes shipping.
 
 ## What do owners say about cold plunge warranty claims?
 
 **Owner reviews point to the chiller, leaks and slow support as the recurring problems, often just after the one-year warranty ends.** We summarize; we have not verified individual cases.
 
-- **Plunge** holds a 3.6/5 TrustScore from 610 reviews. Recent complaints mention leaks, pumps and filter or coil parts, leaks appearing just after the 12-month warranty, missed extended-warranty deadlines and slow email replies; other reviewers praise support ([Trustpilot](https://www.trustpilot.com/review/plunge.com?page=8)).
-- **Arctic Warriors** holds 1.4/5 from 76 reviews, with repeated reports of chillers that stop cooling or leak, replacements that also failed, and claims delayed near the one-year mark ([Trustpilot](https://au.trustpilot.com/review/arctic-warriors.com?page=2)).
-- **Coldture** holds 4.1/5 from 122 reviews; complaints include chiller or control-board failures after warranty and leaks at connectors ([Trustpilot](https://nz.trustpilot.com/review/coldture.com)).
+- Plunge holds a 3.6/5 TrustScore from 610 reviews. Recent complaints mention leaks, pumps and filter or coil parts, leaks appearing just after the 12-month warranty, missed extended-warranty deadlines and slow email replies; other reviewers praise support ([Trustpilot](https://www.trustpilot.com/review/plunge.com?page=8)).
+- Arctic Warriors holds 1.4/5 from 76 reviews, with repeated reports of chillers that stop cooling or leak, replacements that also failed, and claims delayed near the one-year mark ([Trustpilot](https://au.trustpilot.com/review/arctic-warriors.com?page=2)).
+- Coldture holds 4.1/5 from 122 reviews; complaints include chiller or control-board failures after warranty and leaks at connectors ([Trustpilot](https://nz.trustpilot.com/review/coldture.com)).
 
 The takeaway is practical: register the product, keep the receipt and photos of your setup (clearance, outlet, filter dates), and note when your warranty ends.
 
@@ -91,7 +91,7 @@ The takeaway is practical: register the product, keep the receipt and photos of 
 
 **Electricity for a chiller runs about $22 to $28 a month on our assumptions, and one out-of-warranty chiller replacement costs about $2,900 to $3,500, which is 75% to 90% of the price of a $3,799 plunge.**
 
-Assumptions: U.S. average residential electricity of 18.17¢/kWh (September 2026, [EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a)); the chiller runs 6 hours a day on average (it varies a lot with room temperature and set point). Coldture lists 850W average draw for its Chiller Pro: 5.1 kWh a day, about **$28 a month**. Redwood says its standard chiller costs about 10¢ an hour at 15¢/kWh, which is about 12¢ an hour at today's average, or **$22 a month** at 6 hours a day. These are estimates; try your own numbers in our [running-cost calculator](/running-cost-calculator/).
+Assumptions: U.S. average residential electricity of 18.17¢/kWh (September 2026, [EIA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a)); the chiller runs 6 hours a day on average (it varies a lot with room temperature and set point). Coldture lists 850W average draw for its Chiller Pro: 5.1 kWh a day, about $28 a month. Redwood says its standard chiller costs about 10¢ an hour at 15¢/kWh, which is about 12¢ an hour at today's average, or $22 a month at 6 hours a day. These are estimates; try your own numbers in our [running-cost calculator](/running-cost-calculator/).
 
 | 5-year example | Purchase | Electricity (60 months) | One chiller replacement after warranty | 5-year total |
 |---|---|---|---|---|
@@ -106,12 +106,12 @@ Replacement chiller prices are list prices on Dec 11, 2026: Plunge Pro Chiller $
 
 **Pay for longer chiller coverage if your plunge sits outside, runs year-round, or costs more than about $5,000; skip it if you are trying cold plunging for a season.**
 
-**Good for a long or extended warranty:**
+Good for a long or extended warranty:
 - You'll keep the plunge outdoors, where heat, sun and freezing nights work the chiller hardest.
 - You can't do your own repairs and want a technician to come to you (Plunge, or a brand that pays for a local tech).
 - You're buying a $6,000 to $10,000 plunge and a $3,000 chiller replacement would sting.
 
-**Skip it if:**
+Skip it if:
 - You're testing the habit. A tub and bagged ice for a few months, or a cheaper plunge from [Costco](/guides/costco-vs-direct-saunas-cold-plunges/) with its return policy, costs far less.
 - You're handy and the brand ships parts quickly; a parts-only warranty may be enough.
 - The extension's terms (deadline, who repairs, what's excluded) aren't in writing before you pay.
