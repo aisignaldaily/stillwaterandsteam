@@ -112,7 +112,7 @@ Good for a long or extended warranty:
 - You're buying a $6,000 to $10,000 plunge and a $3,000 chiller replacement would sting.
 
 Skip it if:
-- You're testing the habit. A tub and bagged ice for a few months, or a cheaper plunge from [Costco](/guides/costco-vs-direct-saunas-cold-plunges/) with its return policy, costs far less.
+- You're testing the habit. A tub and bagged ice for a few months ([here's what ice really costs](/guides/cold-plunge-chiller-vs-ice-cost/)), or a cheaper plunge from [Costco](/guides/costco-vs-direct-saunas-cold-plunges/) with its return policy, costs far less.
 - You're handy and the brand ships parts quickly; a parts-only warranty may be enough.
 - The extension's terms (deadline, who repairs, what's excluded) aren't in writing before you pay.
 
@@ -144,6 +144,7 @@ It can be if the plunge is outdoors and expensive, since a replacement chiller l
 
 - [All cold plunge guides](/cold-plunges/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)
+- [Cold plunge chiller vs ice: which is cheaper per year?](/guides/cold-plunge-chiller-vs-ice-cost/)
 - [Running-cost calculator](/running-cost-calculator/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/)

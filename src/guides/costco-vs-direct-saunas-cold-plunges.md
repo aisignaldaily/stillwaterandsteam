@@ -123,6 +123,7 @@ Costco for the lowest price and easy returns; direct for premium chillers, publi
 ## Related
 
 - [Which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
+- [Cold plunge chiller vs ice: which is cheaper per year?](/guides/cold-plunge-chiller-vs-ice-cost/)
 - [Home sauna vs spa visits payback calculator](/sauna-payback-calculator/)
 - [What is the best infrared sauna under $3,000? 9 models compared](/guides/best-infrared-saunas-under-3000/)
 - [All cold plunge guides](/cold-plunges/)
