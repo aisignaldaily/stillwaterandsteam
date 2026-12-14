@@ -113,7 +113,7 @@ Over five years, a $659 BioMax 300 (180 W) costs about $670 all-in; a $315 mask 
 
 **Buy a mask** if your interest is your face only and you value a cordless, hands-free routine. Buy a panel if you want one device for face and body and care about warranty length and published specs; a small panel like the MitoMIN ($249) or Hooga HG300 ($189) costs less than most masks. Buy a mat or blanket if you mainly want your back and legs covered and price per square inch matters most. Skip all of them if you are buying in hope of a specific medical result: talk to your doctor or dermatologist first, because we can't tell you what any device will do.
 
-If you also want heat, see our [best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/), which includes cabins with built-in red light, and the [saunas hub](/saunas/). For pairing heat and cold, see [contrast therapy](/contrast-therapy/).
+If you also want heat, see our [best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/), which includes cabins with built-in red light, our [best infrared sauna with red light therapy](/guides/best-infrared-sauna-with-red-light/) comparison of what the built-in light costs, and the [saunas hub](/saunas/). For pairing heat and cold, see [contrast therapy](/contrast-therapy/).
 
 ## Safety note
 
@@ -143,6 +143,7 @@ Very little: about $0.40 to $4 a year at five sessions a week for the devices we
 
 - [All red light therapy guides](/red-light-therapy/)
 - [Best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/)
+- [Best infrared sauna with red light therapy](/guides/best-infrared-sauna-with-red-light/)
 - [Running-cost calculator](/running-cost-calculator/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Sauna guides](/saunas/)
