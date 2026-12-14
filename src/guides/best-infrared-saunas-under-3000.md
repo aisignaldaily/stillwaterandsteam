@@ -150,6 +150,7 @@ About 20–25 cents a session, or $45–$80 a year, at average U.S. electricity 
 - [Home sauna vs spa visits payback calculator](/sauna-payback-calculator/)
 - [All sauna guides](/saunas/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
+- [Sauna and cold plunge bundles: do they really save money?](/guides/sauna-and-cold-plunge-bundle/)
 - [Cold plunge guides](/cold-plunges/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)
 - [How we review](/how-we-review/)
