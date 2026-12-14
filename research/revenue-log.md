@@ -16,3 +16,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 
 ## 2026-12-13: launch boost guide (contrast therapy)
 - Published the sauna + cold plunge bundle comparison (priority #2). Why: combos are the fastest-growing segment, the New Year peak starts Dec 15, and the contrast-therapy hub had no guides. Finding worth reusing in deals posts: Plunge bundles equal the sum of separate sale prices; Coldture's Contrast Recovery is a real $1,999 off.
+
+- 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.

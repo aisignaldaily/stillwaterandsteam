@@ -44,6 +44,9 @@ Before writing ANY guide, pick the topic with the most search value, not just th
 4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
 5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
 
+## Demand check (Bing Webmaster, 3-month impressions, pulled 2026-12-14)
+red light therapy 26.4K (18.1K US) | hot tub 10.8K | massage chair 9.1K | cold plunge 2.3K | home sauna 1.0K | sauna blanket 770. Coverage is upside down: red light has 1 guide and massage chairs 0, while cold plunges have 4. Next guides favour red light (spec-only: irradiance at stated distance, wavelengths, panel size, EMF, flicker, warranty; never health claims) and massage chairs (Osaki, Human Touch, Prime Massage Chairs: size and doorway/wall clearance, weight limit, warranty fine print, delivery and white-glove cost). Keep the New Year cold plunge/sauna peak, but every third guide goes to red light or massage chairs.
+
 ## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
 Dec 15-Feb 15 is the New Year wellness peak: prioritise cold plunge and sauna buying guides, "is it worth it", cost-to-run and "under $X" topics; hot tub topics peak again in autumn. Mar-Apr: outdoor saunas and backyard setup. Black Friday / Prime Day: deals posts only with real brand codes.
 When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).
