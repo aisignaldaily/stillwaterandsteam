@@ -8,7 +8,7 @@ updated: 2026-12-10
 minutes: 12
 ---
 
-The best plug-and-play hot tub for most buyers is a rotomolded 120V tub such as the **Lifesmart LS350DX ($3,299 at Home Depot)** or one of Costco's Aquaterra and Evolution models. Spend more on a Freeflow or Hot Spring Hot Spot ($5,499 to $10,999) only if you want a dealer to service it or a path to 240V later. Every 120V tub still needs a dedicated 15 or 20 amp GFCI-protected outlet and no extension cord. Most of them also turn the heater off while the jets run, which is what limits them in a cold winter.
+The best plug-and-play hot tub for most buyers is a [rotomolded](/guides/rotomolded-vs-acrylic-hot-tub/) 120V tub such as the **Lifesmart LS350DX ($3,299 at Home Depot)** or one of Costco's Aquaterra and Evolution models. Spend more on a Freeflow or Hot Spring Hot Spot ($5,499 to $10,999) only if you want a dealer to service it or a path to 240V later. Every 120V tub still needs a dedicated 15 or 20 amp GFCI-protected outlet and no extension cord. Most of them also turn the heater off while the jets run, which is what limits them in a cold winter.
 
 *Researched from specs, prices and owner feedback; we have not tested these tubs. Brand pages, retailer listings and manuals were checked on December 10, 2026. Prices change often, so check the listing before you buy.*
 
@@ -139,6 +139,7 @@ Yes with the cover on and short soaks, but a 1 kW heater spends about 40% of its
 
 ## Related
 
+- [Rotomolded vs acrylic hot tubs: 10 tubs compared](/guides/rotomolded-vs-acrylic-hot-tub/)
 - [Is a hot tub worth it? 10-year cost per soak for 4 tub types](/guides/is-a-hot-tub-worth-it/)
 - [Hot tub running cost calculator](/running-cost-calculator/)
 - [How much does a hot tub cost to run per month?](/guides/hot-tub-cost-to-run-per-month/)

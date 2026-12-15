@@ -139,6 +139,7 @@ A 120V rotomolded tub on a gravel base, plugged into a dedicated outlet, used at
 
 ## Related
 
+- [Rotomolded vs acrylic hot tubs: 10 tubs compared](/guides/rotomolded-vs-acrylic-hot-tub/)
 - [How much does a hot tub cost to run per month? 11 models and 4 climates worked out](/guides/hot-tub-cost-to-run-per-month/)
 - [What are the best plug-and-play hot tubs? 13 120V models compared](/guides/best-plug-and-play-hot-tubs/)
 - [Running cost calculator](/running-cost-calculator/)

@@ -13,6 +13,9 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Table: sauna brands compared on warranty labour, quoted delivery time, phone support.
 4. Inflatable/plug-and-play hot tubs heat slowly in cold weather (Jacuzzi: 12-48 hours; Intex PureSpa Best Buy reviews).
    - Guide: winter heating time and running cost for plug-and-play and inflatable tubs.
+5. Cracked rotomolded hot tub shells: "covered" can mean a bare replacement shell with the owner paying freight and moving the pump and heater, or a denial over the foundation (added 2026-12-15; Wayfair rotomolded tub owner on Trouble Free Pool post 2635804, several Dream Maker owners on Trustpilot; small sample of unhappy owners).
+   - Table columns: shell covers leaks or finish, who pays shell-swap labor and freight, relocation and transfer rules, required base.
+   - Guide: "What voids a hot tub warranty?" (Wednesday how-to list).
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
