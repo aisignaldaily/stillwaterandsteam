@@ -16,6 +16,9 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
 5. Cracked rotomolded hot tub shells: "covered" can mean a bare replacement shell with the owner paying freight and moving the pump and heater, or a denial over the foundation (added 2026-12-15; Wayfair rotomolded tub owner on Trouble Free Pool post 2635804, several Dream Maker owners on Trustpilot; small sample of unhappy owners).
    - Table columns: shell covers leaks or finish, who pays shell-swap labor and freight, relocation and transfer rules, required base.
    - Guide: "What voids a hot tub warranty?" (Wednesday how-to list).
+6. The base settles or was never level, and the fix owners reach for (shims) can void the warranty (added 2026-12-16; Bullfrog A8 on Trouble Free Pool 173643, Fantasy Entice on TFP post 2660245, Coleman thread on What's the Best Hot Tub topic 3708, Dream Maker on Trustpilot). Lifesmart, Freeflow and Hot Spring all ban shims and exclude damage from an inadequate foundation.
+   - Table columns: required base, level tolerance (half an inch per 10 ft), shims allowed?, foundation exclusion.
+   - Guides: "Hot tub on a deck or patio: base and pad options", "What voids a hot tub warranty?".
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 

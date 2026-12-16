@@ -41,7 +41,7 @@ def prose(text):
         s = line.strip()
         if s.startswith("|") or s.startswith("<") or s.startswith("```") or s.startswith("!["):
             continue
-        out.append(line)
+        out.append(re.sub(r"\]\([^)\s]*\)", "]", line))  # link targets aren't prose
     return "\n".join(out)
 
 

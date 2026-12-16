@@ -47,7 +47,7 @@ Two common claims don't hold up here. The first is that rotomolded means "plug-i
 
 Don't read too much into the jet count, though. What pushes water through those jets is the pump, and the Relay has two 1.5 HP continuous-duty pumps against the LS350DX's single 1 HP. The more jets one small pump feeds, the less each one gets. If deep massage is why you're buying, that's the best argument for a good acrylic tub.
 
-Empty weight stops mattering once you fill up. Spread over its footprint, the LS600DX works out to about 93 lb per square foot full and the Relay about 96. Either one needs a proper pad or a deck built for the load.
+Empty weight stops mattering once you fill up. Spread over its footprint, the LS600DX works out to about 93 lb per square foot full and the Relay about 96. Either one needs a proper pad or a deck built for the load; our [hot tub weight guide](/guides/hot-tub-weight-with-water/) has the per-foot numbers for 16 models.
 
 ## Which shell has the better warranty?
 
