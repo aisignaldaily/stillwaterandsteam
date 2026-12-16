@@ -63,6 +63,8 @@ We built this table from each maker's spec page. It puts panels, masks, mats, bl
 3. Masks vary more than any other format. Prices run from $199 to $499, wavelengths from two to four bands, and the makers describe output in three different ways (mW/cm² at the surface, an approximate mW/cm², or joules per session).
 4. Irradiance claims are not comparable across brands. Some give a distance, some say "at surface", some give none. Even one brand's two meters disagree by more than 2×. Use these numbers to compare models within one brand, not across brands.
 
+To compare two panels on price per square inch, per LED and per watt with today's prices, use our [red light panel price calculator](/red-light-panel-calculator/).
+
 ## Red light panels: good for, skip it if
 
 A panel is a flat array of LEDs, from a 12 × 9 inch MitoMIN ($249) to a 10 × 43 inch MitoPRO 1500X ($1,299), that you stand or sit in front of at 6 to 24 inches. Bigger panels can be linked or mounted on a door or stand; Mito sells a floor stand for $199. PlatinumLED suggests about 8 to 14 inches for body areas and 16 to 24 inches for the face.
@@ -144,6 +146,7 @@ Very little: about $0.40 to $4 a year at five sessions a week for the devices we
 - [All red light therapy guides](/red-light-therapy/)
 - [Best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/)
 - [Best infrared sauna with red light therapy](/guides/best-infrared-sauna-with-red-light/)
+- [Red light panel price calculator](/red-light-panel-calculator/)
 - [Running-cost calculator](/running-cost-calculator/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Sauna guides](/saunas/)

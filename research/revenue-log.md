@@ -30,3 +30,26 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Awin join requests sent (Raheel approved the list in chat): Sunlighten, Sweat Kingdom, JNH Lifestyles, Ice Barrel, Plunge Chill, Aquavoss, Segway (Navimow), Bluetti US, EcoFlow, Xlaserlab.
 - Skipped: RecoSauna (not on Awin), Heat Healer (listed, but Awin link status is red; revisit).
 - Next: check Awin Pending/Joined tabs and Gmail for approvals; after each approval add a /go/<brand> redirect in static/_redirects, swap links, test, log here.
+
+## 2026-12-16: weekly revenue review
+Found:
+- Demand: Google and Bing autocomplete were both refused by WebFetch again (suggestqueries.google.com and api.bing.com), so this week's wording comes from WebSearch result titles. Red light (26.4K Bing) and massage chairs (9.1K) are still the biggest gaps: 2 red light guides, 0 massage chair guides, and no tool for either until today.
+- Competitors: for "best red light therapy panel under $500" the top specialist page (lighttherapyinsiders.com) lists 3 panels with no table, no calculator and no measured numbers on the page; the rest are Amazon list sites. Nobody shows price per square inch, per LED or per watt. For "will a massage chair fit through my door", easymassagechair.com gives no inches at all; Human Touch's support page has per-model doorway widths nobody has tabulated.
+- News: CPSC recall 26-784 (Sep 17, 2026) covers about 41,580 Sauna360 infrared/hybrid saunas (Finnleo, Helo, Radiant Health, Tylo, Saunatec), many sold at Costco, $6,000-$13,000. Earlier 2026 recalls: Lifepro and Tzumi sauna blankets, Giantex/Costway portable steam saunas, DIY Cold Plunge heater kits. No red light panel or massage chair recall found.
+- Programs (read today, nothing applied for):
+  - Human Touch: on Awin, merchant 102823, 3% rising to 8% for high performers, 90-day cookie (https://ui.awin.com/merchant-profile/102823; the copy we could read was dated Sep 29, 2026, so confirm inside Awin). Best fit for the empty massage chair hub.
+  - Furniture For Life (OHCO, Positive Posture, KOYO, Panasonic chairs): on Awin, merchant 131229, 30-day cookie, rate not public (https://ui.awin.com/merchant-profile/131229; copy dated Oct 25, 2026).
+  - Osaki Titan: FlexOffers, 4% per sale, cookie not stated (https://www.flexoffers.com/affiliate-programs/osaki-titan-massage-chair-affiliate-program/). Not on Awin as far as we could find.
+  - Mito Red Light: direct program on Social Snowball, 10% devices, 20% skincare, 7-day cookie, paid 60 days after purchase, $200 minimum and 2 sales, no brand-term PPC, coupon sites go through impact.com (https://mitoredlight.com/pages/affiliate-program-agreement). Short cookie: lean on comparison pages close to the purchase.
+  - PlatinumLED (Affiliatly), Joovv (LeadDyno), Omnilux (Superfiliate): direct programs according to another publisher's disclosure page (https://redlightverified.pages.dev/disclosure/); rates and cookies not verified. CurrentBody (sells masks) is on Awin, 2-10%, 45-day per the same page; not verified on Awin.
+  - Hooga: no program page found. humantouch.com/affiliate has no program details; use the Awin listing.
+Changed:
+- New tool /red-light-panel-calculator/ (src/pages/red-light-panel-calculator.html): compares two panels on price per square inch, per LED, per watt and yearly electricity, with 7 panels preloaded and a static comparison table. Why: red light is the largest demand on the site and had no tool; competitors have no such table. All prices and specs checked Dec 16 on the linked pages. Left out BioMax 900 (two wattage figures on the page), Joovv Solo (VA only) and MitoMIN (page not re-read today).
+- Linked it from tools.html, the home page tool cards, the red light hub, the panel vs mask guide and the sauna with red light guide.
+- topic-log.md: new priority block for red light and massage chairs with sourced numbers (Human Touch doorway widths, Hooga and Mito sub-$500 specs) so the daily task can start from them.
+- CLAUDE.md affiliate section: added the program terms above.
+Watch next week:
+- Awin approvals (Sunlighten, Sweat Kingdom, JNH, Ice Barrel, Plunge Chill, Aquavoss) and add /go/ redirects as they land.
+- First massage chair guide live; then build the fit checker once 3+ brands' doorway and wall figures are sourced.
+- Re-check the calculator's seven prices at the next review (Mito showed an EARLYBLACK banner; prices may move after the holidays).
+- Not re-checked today: the Dec 11 guide's $189 HG300 price on the Hooga store page (Recovery for Athletes shows $199). Check at that guide's refresh.

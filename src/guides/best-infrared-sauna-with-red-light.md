@@ -102,7 +102,7 @@ We looked for owner posts about the panels themselves and found too few to call 
 
 ## Who should skip a red light sauna?
 
-Skip it if you already own a sauna: a standalone panel used before or after is far cheaper than replacing a cabin. Skip it if your budget is under about $4,000, because below that you're choosing between a portable tent and a cabin that doesn't publish its light spec.
+Skip it if you already own a sauna: a standalone panel used before or after is far cheaper than replacing a cabin, and our [red light panel price calculator](/red-light-panel-calculator/) compares seven of them on price per square inch. Skip it if your budget is under about $4,000, because below that you're choosing between a portable tent and a cabin that doesn't publish its light spec.
 
 Renters and anyone likely to move should think twice about the built-in route too. A sauna that needs a 20A or 30A circuit is harder to take with you, and the new circuit stays in the wall.
 
