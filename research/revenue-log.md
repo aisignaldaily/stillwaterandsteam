@@ -18,3 +18,8 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Published the sauna + cold plunge bundle comparison (priority #2). Why: combos are the fastest-growing segment, the New Year peak starts Dec 15, and the contrast-therapy hub had no guides. Finding worth reusing in deals posts: Plunge bundles equal the sum of separate sale prices; Coldture's Contrast Recovery is a real $1,999 off.
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+## 2026-12-16 Affiliate networks started
+- Awin: publisher application submitted (stillwaterandsteam.com primary); decision emailed to raheelsohail@gmail.com. Other five sites to be added inside the account after approval.
+- impact.com: partner account created (individual, publisher, website, product and service reviews). stillwaterandsteam.com verified with the impact-site-verification meta tag in templates/base.html (keep it). Profile saved from the auto-generated text.
+- impact.com Marketplace auto-screen: Declined for now (new account, little traffic). It does not block brand programs: apply to each brand through its own impact.com sign-up link or accept invitations. Retry the Marketplace after the sites have real traffic.
