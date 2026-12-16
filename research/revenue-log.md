@@ -23,3 +23,10 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Awin: publisher application submitted (stillwaterandsteam.com primary); decision emailed to raheelsohail@gmail.com. Other five sites to be added inside the account after approval.
 - impact.com: partner account created (individual, publisher, website, product and service reviews). stillwaterandsteam.com verified with the impact-site-verification meta tag in templates/base.html (keep it). Profile saved from the auto-generated text.
 - impact.com Marketplace auto-screen: Declined for now (new account, little traffic). It does not block brand programs: apply to each brand through its own impact.com sign-up link or accept invitations. Retry the Marketplace after the sites have real traffic.
+
+## 2026-12-16 Correction: Awin approved, impact.com declined
+- Awin publisher ID 3190435 is APPROVED (16 Dec). All six sites are listed under Promotional Spaces.
+- impact.com partner application (account 8466218) was DECLINED; Marketplace blocked. Paused, revisit later. The earlier note that the decline "does not block brand programs" was wrong.
+- Awin join requests sent (Raheel approved the list in chat): Sunlighten, Sweat Kingdom, JNH Lifestyles, Ice Barrel, Plunge Chill, Aquavoss, Segway (Navimow), Bluetti US, EcoFlow, Xlaserlab.
+- Skipped: RecoSauna (not on Awin), Heat Healer (listed, but Awin link status is red; revisit).
+- Next: check Awin Pending/Joined tabs and Gmail for approvals; after each approval add a /go/<brand> redirect in static/_redirects, swap links, test, log here.
