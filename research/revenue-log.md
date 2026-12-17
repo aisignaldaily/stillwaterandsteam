@@ -53,3 +53,6 @@ Watch next week:
 - First massage chair guide live; then build the fit checker once 3+ brands' doorway and wall figures are sourced.
 - Re-check the calculator's seven prices at the next review (Mito showed an EARLYBLACK banner; prices may move after the holidays).
 - Not re-checked today: the Dec 11 guide's $189 HG300 price on the Hooga store page (Recovery for Athletes shows $199). Check at that guide's refresh.
+
+## 2026-12-16 Second batch of Awin join requests (Raheel approved in chat)
+Sent and pending: Anthbot US, PowerSmart, CHASING Cleaner, Hookii (lawn/pool); AlorAir Crawlspace (home power; AlorAir dehumidifiers already approved); Human Touch, Furniture For Life Massage Chairs (stillwater); Anycubic US, Elegoo, Layerline, Creality, Bambu Lab (laser/3D printers); Frizzlife, Weddell Water US, Water Anywhere, Kind Water (water filters). Not found in the US Awin list: WYBOT, Levoit/Vesync. Not on Awin (need Raheel's OK before applying elsewhere): Carl's Place, Shop Indoor Golf, Aquasana, US Water Systems, Osaki, OMTech, Mito Red Light.
