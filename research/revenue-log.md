@@ -56,3 +56,6 @@ Watch next week:
 
 ## 2026-12-16 Second batch of Awin join requests (Raheel approved in chat)
 Sent and pending: Anthbot US, PowerSmart, CHASING Cleaner, Hookii (lawn/pool); AlorAir Crawlspace (home power; AlorAir dehumidifiers already approved); Human Touch, Furniture For Life Massage Chairs (stillwater); Anycubic US, Elegoo, Layerline, Creality, Bambu Lab (laser/3D printers); Frizzlife, Weddell Water US, Water Anywhere, Kind Water (water filters). Not found in the US Awin list: WYBOT, Levoit/Vesync. Not on Awin (need Raheel's OK before applying elsewhere): Carl's Place, Shop Indoor Golf, Aquasana, US Water Systems, Osaki, OMTech, Mito Red Light.
+
+## 2026-12-17 Awin approvals seen in My Programs
+Approved: Plunge Chill (mid 122418, a separate brand from Plunge; domain not yet confirmed, so no /go/ link yet), AlorAir Crawlspace (mid 104549), Alorair the dry air (124284), Frizzlife (117015), Kind Water (123784), Anycubic US (129417). Awin stats shown: Plunge Chill EPC USD 5.49, approval 41%, avg payment 84 days. To wire: open Plunge Chill in Awin Link Builder, read its profile URL, add /go/plungechill and use it in cold-plunge guides where Plunge Chill is a real pick (do not add a pick only for commission).
