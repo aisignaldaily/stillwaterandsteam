@@ -71,7 +71,7 @@ Assumptions:
 
 Across a year in a four-season climate, that comes to about 2,500 to 3,000 kWh, or $450 to $550 at the national average. That is higher than the CEC's 1,580–1,910 kWh test-condition averages because winter months count more.
 
-For an inflatable tub, the same method using a 210-gallon inflatable at its legal cap gives about 223 kWh ($41) in a 65°F month and 321 kWh ($58) at 45°F. Inflatables are not made for real cold anyway. Intex says not to use its PureSpa when the air or water is 39°F or below, and Bestway's SaluSpa manual sets the same 39°F line ([Intex manual](https://manuals.plus/m/0c8cfe8a0ccb8883a4d2cc87f32d9215799edbe753b8aa9417b136d345bb5341), [SaluSpa manual](https://manuals.plus/m/99f7370bc923de40419ddfa633d5e25181c102e75e96f9965cb4f625ca2673a5)).
+For an inflatable tub, the same method using a 210-gallon inflatable at its legal cap gives about 223 kWh ($41) in a 65°F month and 321 kWh ($58) at 45°F. Most inflatables aren't meant for real cold. Intex says not to use its PureSpa when the air or water is 39°F or below, and an older Bestway SaluSpa manual sets the same line, though Bestway's current winter guide allows use down to 14°F ([cold limits by brand](/guides/best-inflatable-hot-tubs-for-winter/), [Intex manual](https://manuals.plus/m/0c8cfe8a0ccb8883a4d2cc87f32d9215799edbe753b8aa9417b136d345bb5341), [SaluSpa manual](https://manuals.plus/m/99f7370bc923de40419ddfa633d5e25181c102e75e96f9965cb4f625ca2673a5)).
 
 To redo this with your own numbers: look up your rate on your bill. Multiply the kWh row for your climate by that rate. Then add $10–$30 for chemicals and filters.
 
@@ -122,7 +122,7 @@ Roughly 150 to 350 kWh for a typical covered tub: about 180 kWh in a mild month 
 For a tub you use several times a week, yes in practice. Keep it at temperature with the cover on, and lower the set point a few degrees if you are away for several days. Never switch it off in freezing weather without winterizing it.
 
 **Do inflatable hot tubs cost less to run?**
-No. They cost less to buy, but California's rules allow them about 45% more standby power than a hard-sided tub of the same size, and makers say not to use them at 39°F or below. In mild weather, expect roughly $35 to $45 a month at average rates.
+No. They cost less to buy, but California's rules allow them about 45% more standby power than a hard-sided tub of the same size, and most makers say not to use them at 39°F or below. In mild weather, expect roughly $35 to $45 a month at average rates.
 
 **Does a hot tub cost more to run in winter?**
 Yes. Using Hot Spring's own figures, the same tub uses about 2.6 times as much energy in a 35°F climate as in a 75°F one. Our estimate rises from about 184 kWh in a 65°F month to about 349 kWh in a 20°F month.

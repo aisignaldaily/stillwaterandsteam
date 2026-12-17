@@ -37,7 +37,7 @@ Between about **$9,000 and $24,500**, depending far more on the tub type and siz
 How we got there:
 
 - **Electricity.** We used the keep-hot energy from our [hot tub running cost guide](/guides/hot-tub-cost-to-run-per-month/) for a year split evenly between mild (65°F), cool (45°F) and cold (30°F) months, then scaled it by each tub's legal standby limit under California's spa rule ([20 CCR § 1605.3](https://www.law.cornell.edu/regulations/california/20-CCR-1605.3)). That gives 219 to 354 kWh a month for the hard-sided tubs. Real tubs often beat the limit, so treat these as cautious numbers.
-- **Inflatable season.** Intex and Bestway say not to use their inflatables at 39°F or below ([Intex manual](https://manuals.plus/m/0c8cfe8a0ccb8883a4d2cc87f32d9215799edbe753b8aa9417b136d345bb5341)), so we counted 8 months of use and a new tub every 3 years.
+- **Inflatable season.** Intex says not to use its inflatables at 39°F or below ([Intex manual](https://manuals.plus/m/0c8cfe8a0ccb8883a4d2cc87f32d9215799edbe753b8aa9417b136d345bb5341)), and other brands' [cold limits vary](/guides/best-inflatable-hot-tubs-for-winter/), so we counted 8 months of use and a new tub every 3 years.
 - **Setup.** HomeGuide puts a new 240V/50A circuit at $800 to $1,600, tying into existing wiring at $150 to $500, a concrete pad at $500 to $2,500, delivery at $200 to $500 and permits at $100 to $250 ([HomeGuide](https://homeguide.com/costs/hot-tub-installation-cost)). We used midpoints: $300 outlet work plus a $150 gravel base for the Lifesmart; $300 outlet, $500 base and $350 delivery for the Hot Spot; $1,200 circuit, $1,500 pad, $350 to move it from the curb and $175 permit for the Aquavoss.
 - **Upkeep.** Chemicals and filters at $20 a month, the middle of HomeGuide's $10 to $30 range ([HomeGuide](https://homeguide.com/costs/cost-to-run-a-hot-tub)). One $300 cover, Angi's 2026 national average ([Angi](https://www.angi.com/articles/hot-tub-cover-cost.htm)), since covers last up to 5 or 6 years ([The Cover Guy](https://www.thecoverguy.com/backyard-blast/replacing-your-hot-tub-cover/)). One $600 repair, which is what one long-time owner paid for a heater, pump and GFCI fix after eight years ([Financial Samurai](https://www.financialsamurai.com/hot-tub-economics-the-cost-to-own-and-maintain-a-hot-tub)).
 
@@ -132,13 +132,14 @@ About $75 to $204 a month averaged over 10 years for the four tubs we priced, in
 Usually not much. Above-ground tubs count as personal property, and used tubs often resell for a quarter to a third of their price.
 
 **Are hot tubs worth it in cold climates?**
-Yes, if it's a well-insulated hard-sided tub with a good cover, since that's when many owners use them most. Inflatables aren't meant for use at 39°F or below.
+Yes, if it's a well-insulated hard-sided tub with a good cover, since that's when many owners use them most. Most inflatables aren't meant for use at 39°F or below, though Bestway's winter guide goes down to 14°F.
 
 **What's the cheapest way to own a hot tub?**
 A 120V rotomolded tub on a gravel base, plugged into a dedicated outlet, used at least 3 times a week. In our math that's the lowest cost per soak.
 
 ## Related
 
+- [Best inflatable hot tubs for winter: 10 compared](/guides/best-inflatable-hot-tubs-for-winter/)
 - [Rotomolded vs acrylic hot tubs: 10 tubs compared](/guides/rotomolded-vs-acrylic-hot-tub/)
 - [How much does a hot tub cost to run per month? 11 models and 4 climates worked out](/guides/hot-tub-cost-to-run-per-month/)
 - [What are the best plug-and-play hot tubs? 13 120V models compared](/guides/best-plug-and-play-hot-tubs/)

@@ -139,6 +139,7 @@ Yes with the cover on and short soaks, but a 1 kW heater spends about 40% of its
 
 ## Related
 
+- [Best inflatable hot tubs for winter: 10 compared](/guides/best-inflatable-hot-tubs-for-winter/)
 - [Rotomolded vs acrylic hot tubs: 10 tubs compared](/guides/rotomolded-vs-acrylic-hot-tub/)
 - [Is a hot tub worth it? 10-year cost per soak for 4 tub types](/guides/is-a-hot-tub-worth-it/)
 - [Hot tub running cost calculator](/running-cost-calculator/)
