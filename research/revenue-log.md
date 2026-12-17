@@ -72,3 +72,6 @@ Awin dashboard check 2026-12-17 (pending list pages 1 and 2, Joined, Rejected): 
 
 ## 2026-12-17 Hydragun applied (Awin 87021)
 Applied for stillwaterandsteam.com, status Pending Approval. Terms on the Awin page: up to 5%, 30-day cookie, ~59-day average payment, average order over $650, US region. Products: HeatPod sauna blanket, Supertub cold plunge, massage gun. Fits cold plunge and sauna blanket guides; spec-only, no health claims. Rate is modest (about $30 a sale), so low priority for new guides until approved and click data exists.
+
+## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
+Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
