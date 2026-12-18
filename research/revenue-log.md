@@ -81,3 +81,9 @@ Wave Spas (wavespas.com/en-us) appears to run on Awin: coolinflatables.com links
 
 ## 2026-12-18 Pinterest API access rejected (Social Poster app)
 Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to approve your request for API access", no reason given; appeals go through a ticket under Pinterest API and Developer Tools. Decision (Raheel agreed): do not reapply, do not appeal, and do not create new Pinterest developer or business accounts (ban-evasion risk). Pinterest stays a side channel: when Chrome is on, queue 1-2 pins a day per account using Pinterest's own publish-later option, and Raheel presses Schedule on each. No Buffer. Revenue effort goes to guides and affiliate links (EcoFlow and Clearlight approved on Awin, not yet wired, need a Chrome click-test).
+
+
+## 2026-12-18 EcoFlow and Clearlight wired (click-tested in Chrome)
+Awin terms read on the merchant pages today. EcoFlow (59181): 5% base, page also says 5-8%; 7-day cookie; US, CA, ES, IT, EU, ZA stores only. Clearlight (101701): 5% base, 90-day cookie, media only (no coupon/cashback/code sites). Clearlight does NOT pay on Sanctuary 1-5, Sanctuary Outdoor OD2/OD5, Premieur IS-1-3, custom builds or the Plunge; it pays on the Red Light Therapy towers (Personal, Core, Full Body), Mask, CURVE Dome, Amethyst PEMF mat, HALO ONE, SUN ONE, AROMA ONE, VRT and UV Wands.
+Links tested: /go/ecoflow, /go/ecoflow-delta-3-plus, /go/ecoflow-delta-pro-3, /go/ecoflow-delta-pro-ultra (Home Power) and /go/clearlight-red-light-towers (Stillwater, not used in a guide yet; the Sanctuary sauna guide pick earns nothing, so do not send it through the link). Each landed on the right page with source=aw and our publisher ID 3190435. Swapped the three EcoFlow links in best-power-station-for-home-backup to /go/ and removed a stray ?aff=149 tag that was not ours.
+Fix: five build.py files now add rel="sponsored nofollow noopener" to every /go/ link (waterfilterbuyer already did).
