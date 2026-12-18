@@ -63,7 +63,7 @@ We built this table from each maker's spec page. It puts panels, masks, mats, bl
 3. Masks vary more than any other format. Prices run from $199 to $499, wavelengths from two to four bands, and the makers describe output in three different ways (mW/cm² at the surface, an approximate mW/cm², or joules per session).
 4. Irradiance claims are not comparable across brands. Some give a distance, some say "at surface", some give none. Even one brand's two meters disagree by more than 2×. Use these numbers to compare models within one brand, not across brands.
 
-To compare two panels on price per square inch, per LED and per watt with today's prices, use our [red light panel price calculator](/red-light-panel-calculator/).
+To compare two panels on price per square inch, per LED and per watt with today's prices, use our [red light panel price calculator](/red-light-panel-calculator/). If you've settled on a small panel, we compared 12 of them in [best red light therapy panel under $500](/guides/best-red-light-therapy-panel-under-500/), including outside readings of the light claims.
 
 ## Red light panels: good for, skip it if
 

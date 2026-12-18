@@ -19,6 +19,8 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
 6. The base settles or was never level, and the fix owners reach for (shims) can void the warranty (added 2026-12-16; Bullfrog A8 on Trouble Free Pool 173643, Fantasy Entice on TFP post 2660245, Coleman thread on What's the Best Hot Tub topic 3708, Dream Maker on Trustpilot). Lifesmart, Freeflow and Hot Spring all ban shims and exclude damage from an inadequate foundation.
    - Table columns: required base, level tolerance (half an inch per 10 ft), shims allowed?, foundation exclusion.
    - Guides: "Hot tub on a deck or patio: base and pad options", "What voids a hot tub warranty?".
+7. Budget red light panels arrive rattling or with dead LEDs, the buyer is surprised there's no stand, and a "60-day trial" still means paying the return label (added 2026-12-18; Trustpilot: Bestqool pages 4 and 9, Hooga page 3, Mito Red pages 2 and 8; small sample among 4.4-4.5 star brands). Warranty shipping is free for only 1 month (Bestqool) or 180 days (Mito). EMR-TEK won't take back a unit that's been powered on.
+   - Table columns: return window, who pays the return label, who pays warranty shipping, stand included?, fan noise (dB), measured vs claimed irradiance.
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
