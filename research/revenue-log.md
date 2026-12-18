@@ -91,3 +91,6 @@ Fix: five build.py files now add rel="sponsored nofollow noopener" to every /go/
 
 ## 2026-12-18 Pinterest posting method decided
 Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<slug>.jpg image but locks the destination link to the image URL, so it is not usable. The regular Create Pin page has "Publish at a later date" but needs the image uploaded from the computer. Decision (Raheel: "follow your lead"): no daily Pinterest routine; keep Pinterest as an occasional batch only, and put effort into guides and affiliate approvals. Created the board "Home Backup Power and Mini Split Guides" on the Home Power and Air Pinterest account; no pins are published.
+
+## 2026-12-18 Awin approvals check and /go/ click-test
+Awin 18 Dec: Plunge Chill approved; click-tested /go/plungechill, lands on plungechill.com. Pending: Weddell Water, JNH Lifestyles, Sunlighten, Hydragun, Sweat Kingdom Saunas, Human Touch, Furniture For Life. Use Plunge Chill only where it is a real pick.
