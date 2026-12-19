@@ -21,6 +21,9 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Guides: "Hot tub on a deck or patio: base and pad options", "What voids a hot tub warranty?".
 7. Budget red light panels arrive rattling or with dead LEDs, the buyer is surprised there's no stand, and a "60-day trial" still means paying the return label (added 2026-12-18; Trustpilot: Bestqool pages 4 and 9, Hooga page 3, Mito Red pages 2 and 8; small sample among 4.4-4.5 star brands). Warranty shipping is free for only 1 month (Bestqool) or 180 days (Mito). EMR-TEK won't take back a unit that's been powered on.
    - Table columns: return window, who pays the return label, who pays warranty shipping, stand included?, fan noise (dB), measured vs claimed irradiance.
+8. The sauna trips the breaker, or its manual bans the GFCI that code wants in that room (added 2026-12-19; Golden Designs DYN-6209 manual admits customers' saunas tripped GFCIs after months of working, Harvia KIP manual voids internal-component warranty on a GFI breaker, Mike Holt forum posts on indoor and outdoor saunas, MetaFilter 384285, JustAnswer 1qk9v, Garage Gym Reviews' Dynamic owner summary; small sample).
+   - Table columns: circuit and plug type, shared circuit allowed?, GFCI allowed or banned, overhead clearance and ceiling needed.
+   - Guides: "Sauna in a garage or basement: setup guide" (GFCI and ceiling are the angle), any sauna buying guide.
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 

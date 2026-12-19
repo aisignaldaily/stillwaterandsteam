@@ -105,7 +105,7 @@ At Coldture and Redwood, yes: $699 to $1,999 cheaper on Dec 13, 2026. At Plunge,
 SaunaBox's Pro pair (portable infrared tent, PlungeBox XL and a chiller to 35°F) adds up to $2,597, but the chiller is out of stock. Coldture's Contrast Recovery at $5,999 is the cheapest pair with a chiller you can order today, though it ships as an 8-10 week pre-order.
 
 **Do I need an electrician for a sauna and cold plunge?**
-For any traditional sauna in these bundles, yes: they need a 240V circuit, which HomeGuide puts at $250 to $900. The Coldture and SaunaBox pairs plug into standard outlets.
+For any traditional sauna in these bundles, yes: they need a 240V circuit, which HomeGuide puts at $250 to $900. The Coldture and SaunaBox pairs plug into standard outlets. See [what a home sauna needs](/guides/home-sauna-requirements/) for the circuit each model takes.
 
 **Is the Plunge sauna bundle worth it?**
 The products may be, but the bundle itself saves nothing today versus buying them one at a time. Buying the plunge first keeps the 30-day return option before you commit to a sauna that can't be returned once shipped.

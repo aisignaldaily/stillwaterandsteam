@@ -93,7 +93,7 @@ Sam's Club sells two Maxxus cabins with red light and chromotherapy, both on a s
 
 The most common complaint about budget cabins is heat, not breakdowns. Garage Gym Reviews, which tested a Dynamic 2-person, reached 140°F in under 40 minutes, but summarized Amazon reviewers who said their units never hit 140°F or took much longer, sometimes blamed on gaps between panels ([Garage Gym Reviews](https://www.garagegymreviews.com/dynamic-infrared-sauna-review)). The same summary notes two other patterns: some owners struggled to reach customer service, and one tripped a breaker by running other devices on the same circuit until moving the sauna to a dedicated outlet. Their testers also found the 43-inch bench cramped for two adults.
 
-What that means for you: put the sauna on its own outlet if you can, budget 30 to 45 minutes of warm-up, and treat "2-person" as "1 person comfortably, 2 friendly people."
+What that means for you: put the sauna on its own outlet if you can (our [home sauna requirements guide](/guides/home-sauna-requirements/) covers circuits, GFCI and ceiling height), budget 30 to 45 minutes of warm-up, and treat "2-person" as "1 person comfortably, 2 friendly people."
 
 ## Who a budget infrared sauna suits, and who should skip it
 
