@@ -12,7 +12,7 @@ For most people, the best cold plunge with a chiller under $5,000 is the **Coldt
 
 *Researched from maker and retailer spec pages, prices and owner feedback; we haven't tested these tubs. Prices and specs checked December 12, 2026.*
 
-Price check (Dec 12, 2026): the cheapest complete chiller setup we found was The Pod Company IcePod Pro with its Standard Chiller at $728 from [Recovery for Athletes](https://www.recoveryforathletes.com/products/the-ice-pod). The cheapest hard-sided tub with a chiller was the Sun Home Cold Plunge Vertical at $3,799 from [Sun Home](https://sunhomesaunas.com/products/sun-home-cold-plunge-vertical). We have no discount codes.
+Price check (Dec 12, 2026): the cheapest complete chiller setup we found was The Pod Company IcePod Pro with its Standard Chiller at $728 from [Recovery for Athletes](https://www.recoveryforathletes.com/products/the-ice-pod). The cheapest hard-sided tub with a chiller was the Sun Home Cold Plunge Vertical at $3,799 from [Sun Home](https://sunhomesaunas.com/products/sun-home-cold-plunge-vertical). We have no discount codes. Update, Dec 20: Coldture's Classic bundle was on sale at $3,599.10, and the IcePod Pro with the Standard Chiller was $693 on Recovery for Athletes' [chiller page](https://www.recoveryforathletes.com/products/the-pod-chiller). The tables below use the December 12 prices.
 
 Cold water is a real shock to the body. Talk to your doctor before you start, especially if you have a heart condition, high blood pressure or circulation problems.
 
@@ -75,7 +75,7 @@ Here's the working for the Coldture: 850W for 6 hours is 5.1 kWh a day. At 18.17
 
 We left out filters and sanitizer because every tub here needs them, and replacement costs vary by brand. We also didn't add a chiller replacement, but you should budget for the risk. A replacement chiller runs about $2,200 to $3,500 at today's prices, which is why the warranty section below matters.
 
-If you're wondering whether a chiller is worth it at all versus bagged ice, we did that math separately: at 3 plunges a week a chiller is usually cheaper within 1 to 2.5 years. See [cold plunge chiller vs ice](/guides/cold-plunge-chiller-vs-ice-cost/).
+If you're wondering whether a chiller is worth it at all versus bagged ice, we did that math separately: at 3 plunges a week a chiller is usually cheaper within 1 to 2.5 years. See [cold plunge chiller vs ice](/guides/cold-plunge-chiller-vs-ice-cost/). Not sure you'd use one enough? [Is a cold plunge worth it?](/guides/is-a-cold-plunge-worth-it/) compares the cost per plunge with a studio membership.
 
 ## What do owners complain about with cold plunge chillers?
 

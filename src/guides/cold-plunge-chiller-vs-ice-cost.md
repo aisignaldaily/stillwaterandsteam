@@ -152,6 +152,7 @@ About 1 to 2.5 years for a $2,200 chiller at 3 plunges a week, depending on how 
 ## Related
 
 - [All cold plunge guides](/cold-plunges/)
+- [Is a cold plunge worth it? Cost per plunge vs a studio](/guides/is-a-cold-plunge-worth-it/)
 - [Best cold plunge with chiller under $5,000: 9 setups compared](/guides/best-cold-plunge-with-chiller-under-5000/)
 - [Which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)

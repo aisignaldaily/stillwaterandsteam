@@ -24,6 +24,9 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
 8. The sauna trips the breaker, or its manual bans the GFCI that code wants in that room (added 2026-12-19; Golden Designs DYN-6209 manual admits customers' saunas tripped GFCIs after months of working, Harvia KIP manual voids internal-component warranty on a GFI breaker, Mike Holt forum posts on indoor and outdoor saunas, MetaFilter 384285, JustAnswer 1qk9v, Garage Gym Reviews' Dynamic owner summary; small sample).
    - Table columns: circuit and plug type, shared circuit allowed?, GFCI allowed or banned, overhead clearance and ceiling needed.
    - Guides: "Sauna in a garage or basement: setup guide" (GFCI and ceiling are the angle), any sauna buying guide.
+9. Buyers who change their mind, or get a dud, find the tub can't go back once it's been filled, or lose 15-25% (added 2026-12-20; Trustpilot: Plunge page 8, The Pod Company page 10, Coldture page 2; small sample). Policies back it up: Sun Home bans returns of used or uncrated units, Pod Company bans filled pods, Plunge keeps 25%, LIT 20%, Coldture 15%, Renu only 5%.
+   - Table columns: return window, returnable after filling?, restocking fee in dollars, who pays freight.
+   - Guides: any cold plunge or sauna buying guide; used in "Is a cold plunge worth it?".
 
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
