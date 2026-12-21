@@ -94,3 +94,6 @@ Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<
 
 ## 2026-12-18 Awin approvals check and /go/ click-test
 Awin 18 Dec: Plunge Chill approved; click-tested /go/plungechill, lands on plungechill.com. Pending: Weddell Water, JNH Lifestyles, Sunlighten, Hydragun, Sweat Kingdom Saunas, Human Touch, Furniture For Life. Use Plunge Chill only where it is a real pick.
+
+## 2026-12-21 Awin approvals check (scheduled)
+Gmail: BLUETTI US approved (welcome mail Dec 21). Weddell Water (US) rejected Dec 21. EcoFlow and Plunge Chill were already approved and wired. No mail yet for Sunlighten, Sweat Kingdom, JNH, Ice Barrel, Aquavoss, Segway Navimow, Xlaserlab. Chrome is signed out of Awin, so Bluetti's tracking link is not copied; /go/bluetti not yet added. Raheel emailed once to sign in.
