@@ -140,6 +140,7 @@ Costco sells the Coldture Classic with chiller, the same 106-gallon, 37°F syste
 ## Related guides
 
 - [All cold plunge guides](/cold-plunges/)
+- [Best cold plunge chiller for a bathtub: 14 compared](/guides/best-cold-plunge-chiller-for-bathtub/)
 - [Cold plunge chiller vs ice: which is cheaper per year?](/guides/cold-plunge-chiller-vs-ice-cost/)
 - [Which cold plunge has the best warranty?](/guides/cold-plunge-warranty-compared/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)
