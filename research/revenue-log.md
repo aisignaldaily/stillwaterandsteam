@@ -97,3 +97,6 @@ Awin 18 Dec: Plunge Chill approved; click-tested /go/plungechill, lands on plung
 
 ## 2026-12-21 Awin approvals check (scheduled)
 Gmail: BLUETTI US approved (welcome mail Dec 21). Weddell Water (US) rejected Dec 21. EcoFlow and Plunge Chill were already approved and wired. No mail yet for Sunlighten, Sweat Kingdom, JNH, Ice Barrel, Aquavoss, Segway Navimow, Xlaserlab. Chrome is signed out of Awin, so Bluetti's tracking link is not copied; /go/bluetti not yet added. Raheel emailed once to sign in.
+
+## 2026-12-22: Mito Red Light route checked
+Mito's partnerships page (read 22 Dec) sends review sites and publishers to impact.com (Press/Media/Editorial, and Publishers/Deal/Coupon partners); the Social Snowball sign-up is for individual creators and influencers. Impact has already declined us on other programs, and the Social Snowball route needs a new account with terms and a password (Raheel's step) and is meant for personal creators, so we are NOT applying there for the site. Next step if wanted: apply through the Impact page for Mito Red Light LLC once our Impact status is clear; otherwise link Mito plain. Mito's terms say a discount code alone earns no commission and coupon sites get removed: never publish Mito codes unless supplied by Mito.
