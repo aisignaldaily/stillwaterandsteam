@@ -109,7 +109,7 @@ What we couldn't verify: no brand publishes measured monthly kWh for these model
 
 ## Who should skip a hot tub?
 
-Skip it if you'll soak less than once a week, since you'll pay $22 or more per soak even on the cheapest hard-sided tub. Renters should skip a 240V tub, because the circuit and pad stay with the house. If you pay 30¢ or more for power and want to soak through winter, run the numbers first; a $15,000-plus 10-year bill for a basic tub is normal there.
+Skip it if you'll soak less than once a week, since you'll pay $22 or more per soak even on the cheapest hard-sided tub. Renters should skip a 240V tub, because the circuit and pad stay with the house. If you pay 30¢ or more for power and want to soak through winter, run the numbers first; a $15,000-plus 10-year bill for a basic tub is normal there. Thinking of a swim spa instead? It runs about four times the 10-year cost; see [hot tub vs swim spa](/guides/hot-tub-vs-swim-spa/).
 
 If you mostly want heat after workouts and live alone, a sauna can be cheaper to run per session; see our [sauna guides](/saunas/). If you want hot and cold together, look at [contrast therapy setups](/contrast-therapy/).
 

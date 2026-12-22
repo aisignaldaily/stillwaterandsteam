@@ -183,7 +183,7 @@ Most U.S. residential decks are designed for a 40 lb live load, and Washington S
 Often, yes, but your manual decides. Bullfrog lists pavers and contained pea gravel as common choices, while Hot Spring warns that bricks can settle unevenly even after leveling.
 
 **How much does a swim spa weigh with water?**
-Much more than a hot tub. A 15 ft Endless Pools E500 is 19,585 lb with ten adults, or about 176 lb per square foot.
+Much more than a hot tub. A 15 ft Endless Pools E500 is 19,585 lb with ten adults, or about 176 lb per square foot. Our [hot tub vs swim spa comparison](/guides/hot-tub-vs-swim-spa/) lists filled weights for eight swim spas, from 11,924 to 22,800 lb.
 
 ## Related
 
