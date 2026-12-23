@@ -114,7 +114,7 @@ For a 7 x 7 ft tub with 6 inches to spare all round, that's an 8 x 8 ft base, or
 | Paver patio | $10 to $17 | $640 to $1,088 | Can settle unevenly, so the base underneath matters |
 | Reinforced deck | $15 to $30 | $960 to $1,920 | Only with an engineer's plan |
 
-A pour this small may cost more per foot than the average, so ask for a flat quote. Angi puts deck reinforcement at [$800 to $3,100](https://www.angi.com/articles/can-you-put-hot-tub-on-deck.htm) and doesn't give an engineer's fee.
+A pour this small may cost more per foot than the average, so ask for a flat quote. For wiring, delivery and crane costs too, see [how much a hot tub costs to install](/guides/hot-tub-installation-cost/). Angi puts deck reinforcement at [$800 to $3,100](https://www.angi.com/articles/can-you-put-hot-tub-on-deck.htm) and doesn't give an engineer's fee.
 
 The soil itself is rarely too weak. Codes presume even clay can bear [1,500 lb per square foot](https://seattle.gov/documents/departments/sdci/codes/seattleresidentialcode/2021srcchapter4.pdf), more than ten times what any hot tub here puts down. What goes wrong is uneven settling.
 

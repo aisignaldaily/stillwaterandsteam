@@ -123,7 +123,7 @@ Keep the water at or below 104°F, the long-standing U.S. Consumer Product Safet
 Only a 120V model, and only into a dedicated 15 or 20 amp outlet that nothing else uses, with GFCI protection. Hot Spring and Lifesmart both forbid extension cords, and Lifesmart says using one voids the warranty.
 
 **Do plug and play hot tubs need an electrician?**
-Not if you already have a suitable dedicated, GFCI-protected circuit within reach of the tub. Hot Spring puts that at 6 to 10 feet from the spa. You do need an electrician to add that circuit, a 30A subpanel or a 230V conversion.
+Not if you already have a suitable dedicated, GFCI-protected circuit within reach of the tub. Hot Spring puts that at 6 to 10 feet from the spa. You do need an electrician to add that circuit, a 30A subpanel or a 230V conversion. Our [hot tub installation cost guide](/guides/hot-tub-installation-cost/) prices each of those jobs.
 
 **Can a 110V hot tub run the jets and heater at the same time?**
 Usually not on a 15–20A circuit. Hot Spring and Aquaterra both say the heater turns off while the jet pump runs. Some models, including the Hot Spot TX, SX and Stride and the Lifesmart Sereno, can run both on a 30A circuit with a GFCI subpanel.
