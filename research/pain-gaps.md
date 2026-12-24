@@ -28,6 +28,10 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Table columns: return window, returnable after filling?, restocking fee in dollars, who pays freight.
    - Guides: any cold plunge or sauna buying guide; used in "Is a cold plunge worth it?".
 
+10. Massage chairs: labor coverage ends after year one, then repairs take weeks and cost $600-720 (added 2026-12-24; Trustpilot OSIM North America: 3 owners, paid repairs after the 1-year warranty, $600 and $720 quotes, four paid calls in 3 years; Trustpilot Infinity pages 2 and 10: 2-week technician waits, 4-6 month remote wait, wrong parts, Feb-to-Apr misdiagnosis; small sample of unhappy owners). Policies back it up: Human Touch WholeBody 3/2/1 = 1 yr labor, Osaki 1 yr parts+labor then parts only and no shipping, Kyota 1 yr labor. Returns cost 15% plus freight (Human Touch, Positive Posture), 25-35% at Johnson Fitness.
+   - Table columns: labor years included, price of extension to 3 years labor, in-home vs ship-in, white-glove price, return window and restocking fee, min doorway, wall gap.
+   - Guides: "best massage chair under $3,000" (used), "will a massage chair fit through my door?", "best massage chairs for tall people", "Osaki vs Human Touch".
+
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
 ## Topic log

@@ -153,6 +153,7 @@ About 20–25 cents a session, or $45–$80 a year, at average U.S. electricity 
 - [Sauna and cold plunge bundles: do they really save money?](/guides/sauna-and-cold-plunge-bundle/)
 - [Cold plunge guides](/cold-plunges/)
 - [Costco saunas and cold plunges vs buying direct](/guides/costco-vs-direct-saunas-cold-plunges/)
+- [Best massage chair under $3,000: 10 chairs compared](/guides/best-massage-chair-under-3000/)
 - [How we review](/how-we-review/)
 
 ## Sources

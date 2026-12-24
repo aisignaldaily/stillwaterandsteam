@@ -149,6 +149,7 @@ It can be if the plunge is outdoors and expensive, since a replacement chiller l
 - [Running-cost calculator](/running-cost-calculator/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 - [Best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/)
+- [Best massage chair under $3,000, compared on labor warranty years](/guides/best-massage-chair-under-3000/)
 
 ## Sources
 
