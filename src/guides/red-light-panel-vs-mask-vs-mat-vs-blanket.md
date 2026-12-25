@@ -143,6 +143,7 @@ Very little: about $0.40 to $4 a year at five sessions a week for the devices we
 
 ## Related
 
+- [Mito Red Light vs PlatinumLED vs Hooga: 11 panels compared](/guides/mito-red-light-vs-platinumled-vs-hooga/)
 - [All red light therapy guides](/red-light-therapy/)
 - [Best infrared saunas under $3,000](/guides/best-infrared-saunas-under-3000/)
 - [Best infrared sauna with red light therapy](/guides/best-infrared-sauna-with-red-light/)

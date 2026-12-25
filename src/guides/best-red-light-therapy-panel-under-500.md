@@ -123,7 +123,7 @@ Get the HG500 instead if you'd rather have three years of cover without paperwor
 
 The HG300 is enough for a face or a joint, as long as the fan won't bug you. The MitoMIN 2.0, $50 more, has a lab report but one year less warranty.
 
-We'd skip the ULTRA360 and 300X unless you specifically want their extra wavelengths. You're paying $399 to $449 for a face not much bigger than a sheet of paper. And if you want your whole front covered at once, nothing here does it. Save for something around 35 to 43 inches tall, such as the $1,299 MitoPRO 1500X in our [panel vs mask vs mat comparison](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/).
+We'd skip the ULTRA360 and 300X unless you specifically want their extra wavelengths. You're paying $399 to $449 for a face not much bigger than a sheet of paper. And if you want your whole front covered at once, nothing here does it. Save for something around 35 to 43 inches tall, such as the $1,299 MitoPRO 1500X in our [panel vs mask vs mat comparison](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/). We compare 11 of those bigger panels, with stand prices and return costs, in [Mito Red Light vs PlatinumLED vs Hooga](/guides/mito-red-light-vs-platinumled-vs-hooga/).
 
 ## What we couldn't verify
 
@@ -142,7 +142,7 @@ The Bestqool Pro100 at $319, for its size: about 165 square inches and 100 LEDs.
 On hardware, yes. The $199 Hooga HG300 averaged 55 mW/cm² in one reviewer's test against 60 for Hooga's $399 model, but it's noisier and only about 12 inches tall.
 
 **Is Hooga or Mito Red Light better?**
-Hooga is cheaper per square inch and covers its panels for 3 years. Mito publishes lab reports and both types of meter reading, though its two Original 2.0 panels carry only 2 years.
+Hooga is cheaper per square inch and covers its panels for 3 years. Mito publishes lab reports and both types of meter reading, though its two Original 2.0 panels carry only 2 years. For the full-length panels, see [Mito Red Light vs PlatinumLED vs Hooga](/guides/mito-red-light-vs-platinumled-vs-hooga/).
 
 **What size red light panel do I need?**
 About 12 inches tall is enough for a face or a single joint. For a back or thigh, look at the 19-inch panels, and for full-body coverage you'll need to spend well past $500.

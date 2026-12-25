@@ -121,3 +121,7 @@ Watch next week:
 - First massage chair guide live; Human Touch and Furniture For Life approvals on Awin.
 - CES the week of Jan 6 for chairs with a US price.
 
+
+## 2026-12-25 (guide run)
+- Published "Mito Red Light vs PlatinumLED vs Hooga: 11 panels compared". Why: brand-vs-brand queries have buying intent and weak, stale SERPs; all three brands run affiliate programs (Mito 10% direct via Social Snowball, PlatinumLED direct, Hooga unknown) and the panels are $599-$1,399, so the commission per sale is 2-6x the under-$500 guide. Links are plain brand links until a program approves us. Linked from the under-$500 guide (FAQ and closing) and the panel vs mask guide.
+- Money idea for Raheel's next affiliate batch: PlatinumLED and Mito pay on $1,000+ panels; this guide is the landing page for both. Apply when the 8-10 guide threshold for red light is reviewed.
