@@ -39,7 +39,7 @@ The Solara is the only chair that can sit almost flush against a wall, with **0.
 
 Only the Synca CirC+ and the Kyota M380 publish a range that starts below 5 feet, and only the CirC+ goes past 6'2". If you're 6'3" or 4'11", that narrows things to two chairs fast.
 
-And the Osaki chairs are heavy. The Admiral II weighs 239 lb and needs a 30.7-inch doorway, almost 4 inches more than the WholeBody 8.0. Measure your narrowest door with the door fully open, not the frame.
+And the Osaki chairs are heavy. The Admiral II weighs 239 lb and needs a 30.7-inch doorway, almost 4 inches more than the WholeBody 8.0. Measure your narrowest door with the door fully open, not the frame; our [doorway width guide](/guides/massage-chair-doorway-width/) explains why a 32-inch door only gives you about 30.
 
 ## Which chair would we buy, and why?
 
@@ -142,7 +142,7 @@ From 0.6 inches (Positive Posture Solara) to 9 inches (Human Touch WholeBody 5.1
 
 ### Will a massage chair fit through my door?
 
-Probably, if your door is 30 inches or wider. Human Touch's WholeBody 7.1 and 8.0 need 27 inches, Osaki's Vito 29.5 and the Admiral II 30.7. Measure with the door fully open, and check stair turns too.
+Probably, if the open doorway measures 30 inches or more (a standard 32-inch door opens to about 30). Human Touch's WholeBody 7.1 and 8.0 need 27 inches, Osaki's Vito 29.5 and the Admiral II 30.7. Our [massage chair doorway guide](/guides/massage-chair-doorway-width/) has 20 chairs, box sizes and stair fees.
 
 ### Do massage chair warranties cover labor?
 

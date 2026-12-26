@@ -33,6 +33,10 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Table columns: labor years included, price of extension to 3 years labor, in-home vs ship-in, white-glove price, return window and restocking fee, min doorway, wall gap.
    - Guides: "best massage chair under $3,000" (used), "will a massage chair fit through my door?", "best massage chairs for tall people", "Osaki vs Human Touch".
 
+11. Massage chair delivery day: crews refuse the stairs or decide the chair won't fit and leave it at the door, and the box is often wider than the chair (added 2026-12-26; Best Buy assembly service reviews: third-floor refusal still charged, "won't fit" left at front door, not brought in despite invoice; Home Depot Titan Q&A: bedroom door tight, box too heavy for stairs, canceled rather than driveway; Trustpilot Massage Chair Warehouse: Osaki crew had never installed a chair; small sample). Policies back it up: Human Touch white glove is first floor plus usually one flight, Osaki adds a $120-300 third man and won't remove doors, Massage Chair Planet won't take a refusal and charges freight both ways.
+   - Table columns: min doorway assembled and disassembled, box narrowest side, stairs included, stair fee, what happens if it doesn't fit.
+   - Guides: "will a massage chair fit through my door?" (used), any massage chair guide.
+
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
 ## Topic log
