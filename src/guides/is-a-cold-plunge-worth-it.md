@@ -163,6 +163,7 @@ Nobody publishes a figure. Chillers usually carry a 1 or 2 year warranty, so pla
 - [Best cold plunge with chiller under $5,000](/guides/best-cold-plunge-with-chiller-under-5000/)
 - [Cold plunge chiller vs ice: which is cheaper per year?](/guides/cold-plunge-chiller-vs-ice-cost/)
 - [Is a hot tub worth it?](/guides/is-a-hot-tub-worth-it/)
+- [Is a home sauna worth it? Cost per session vs a spa](/guides/is-a-home-sauna-worth-it/)
 - [Contrast therapy: pairing heat with cold](/contrast-therapy/)
 
 ## Sources
