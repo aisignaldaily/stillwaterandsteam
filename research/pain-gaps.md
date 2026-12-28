@@ -37,6 +37,10 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
    - Table columns: min doorway assembled and disassembled, box narrowest side, stairs included, stair fee, what happens if it doesn't fit.
    - Guides: "will a massage chair fit through my door?" (used), any massage chair guide.
 
+12. Tall users (over about 6'2") in standard chairs: the footwell bends their knees, legs can't stretch with feet in the foot rollers, and shoulder rollers stop below the neck (added 2026-12-28; Best Buy Insignia 2D reviews: 6'4" too short for legs, over 6' can't straighten legs, 6'5" rollers don't reach neck, 5'10"+ knees bend; Best Buy Infinity Prelude: 6'4" says fits 6'2" and under; 5 owners, 2 brands, small sample). Specs back it up: Human Touch WholeBody 8.0 and Kyota Genki stop at 6'2"; height claims for the same chair disagree between dealer and maker blog (Osaki Duke XL 6'8" vs 6'6").
+   - Table columns: published height range (and its source), max weight, extendable footrest, reclined length plus wall gap, doorway.
+   - Guides: "best massage chairs for tall people" (used), any massage chair buying guide or comparison.
+
 Do not use competitor-brand "complaints" pages (e.g. peaksaunas.com) as evidence.
 
 ## Topic log

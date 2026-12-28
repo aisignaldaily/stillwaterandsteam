@@ -112,7 +112,7 @@ Pennies a day. The chairs we checked run on a standard 120-volt outlet, but none
 
 ## Who should skip a chair in this price range?
 
-Skip it if you're over 6'3" or over 300 lb. No chair here publishes a rating above that, and a body outside the range means the rollers miss your shoulders or the footrest doesn't fit.
+Skip it if you're over 6'3" or over 300 lb. No chair here publishes a rating above that, and a body outside the range means the rollers miss your shoulders or the footrest doesn't fit. Our [best massage chairs for tall people](/guides/best-massage-chair-for-tall-people/) guide covers 11 chairs rated up to 6'10", including the $2,499 Titan Grande XL (to 6'5" and 375 lb).
 
 Skip it if your path in is narrower than 27 inches, including stair turns and hallway corners. Human Touch says to call before delivery if your model isn't on its doorway list, and that's good advice for any brand.
 
@@ -134,7 +134,7 @@ The Human Touch WholeBody 8.0 at $1,999 for most people: 5'0" to 6'2", 285 lb, a
 
 ### What is the best massage chair for a tall person under $3,000?
 
-The Synca CirC+ is the only chair here rated past 6'2", to 6'3", and it handles 300 lb. It's a compact chair, so tall people who want a big full-recline chair will have to spend more.
+The Synca CirC+ is the only chair here rated past 6'2", to 6'3", and it handles 300 lb. It's a compact chair, so tall people who want a big full-recline chair will have to spend more. See our [tall people guide](/guides/best-massage-chair-for-tall-people/) for chairs rated to 6'5" and beyond.
 
 ### How much space do you need behind a massage chair?
 

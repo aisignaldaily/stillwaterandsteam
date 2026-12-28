@@ -140,7 +140,7 @@ A few dollars a year. The Solara's manual rates it at 120 W and Panasonic lists 
 
 Doorway widths for the Positive Posture Solara and Panasonic MAK1 (neither publishes one, so we listed chair width); box sizes for the Kyota M380 and Human Touch's other chairs; Human Touch's return inspection fee and return freight cost; Osaki's failed-delivery attempt fee; and what Best Buy's $119.99 service covers on stairs. The Kyota's wall gap is 2 inches on Massage Chair Planet's listing but 4 inches in Kyota's manual, and the Highpointe's taken-apart doorway is 30 inches on one dealer's page and 29.4 on another's. If one of these decides it for you, get the number from the seller in writing before you order.
 
-More chair guides are on our [massage chairs hub](/massage-chairs/). The same measure-before-you-buy approach applies to saunas in our [home sauna requirements guide](/guides/home-sauna-requirements/), and our [hot tub installation cost guide](/guides/hot-tub-installation-cost/) prices delivery for something even heavier.
+More chair guides are on our [massage chairs hub](/massage-chairs/). Big-and-tall chairs are the widest of all (35 inches assembled for the Osaki Duke XL), so check our [best massage chairs for tall people](/guides/best-massage-chair-for-tall-people/) before you measure. The same measure-before-you-buy approach applies to saunas in our [home sauna requirements guide](/guides/home-sauna-requirements/), and our [hot tub installation cost guide](/guides/hot-tub-installation-cost/) prices delivery for something even heavier.
 
 ## FAQ
 
