@@ -137,6 +137,8 @@ Never plunge alone or after drinking. The same article puts the greatest danger 
 
 Plunge's running watts, The Pod Company's filter price and Costco's Coldture price. No maker publishes how long its chiller lasts, so our "dies once" column is a what-if, not a failure rate. Several studio and store pages reached us as stored copies, and the Chicago prices are from 2024, so check before you pay. We also found no survey of how often owners still plunge after a year.
 
+Planning to pay with an HSA or FSA card? The rules for cold plunges match saunas: see [are saunas HSA or FSA eligible?](/guides/are-saunas-hsa-eligible/) before you count on a 30% saving.
+
 ## FAQ
 
 **Is it worth buying a cold plunge for home?**

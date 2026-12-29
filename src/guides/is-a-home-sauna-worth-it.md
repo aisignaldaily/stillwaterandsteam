@@ -45,7 +45,7 @@ How we got there:
 
 The portable SaunaBox wins on paper, but it's a different thing: you sit in a zip-up tent with your head out. If you want to sit in a wooden room, the cheapest real comparison is the Gracia or the Joyous.
 
-You can put your own price, heater and power rate into the [sauna payback calculator](/sauna-payback-calculator/).
+You can put your own price, heater and power rate into the [sauna payback calculator](/sauna-payback-calculator/). Hoping to pay with HSA or FSA money? Read [are saunas HSA or FSA eligible?](/guides/are-saunas-hsa-eligible/) first: it only works with a letter of medical necessity, and a denied claim costs more than paying cash.
 
 ## How much is a sauna studio or spa membership?
 
