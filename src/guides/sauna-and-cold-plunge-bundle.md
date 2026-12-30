@@ -1,33 +1,35 @@
 ---
 title: Sauna and cold plunge bundles: do they really save money?
-description: Sauna and cold plunge bundles checked Dec 13: Plunge's save $0 vs today's separate prices, Coldture's saves $1,999. Real savings, power needs and 5-year costs.
+description: Sauna and cold plunge bundles priced against their parts. Plunge's still saved $0 on Dec 30; Coldture's saved $1,999 on Dec 13. Power needs and 5-year costs.
 hub: contrast-therapy
 type: Comparison
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-30
 minutes: 10
 ---
 
-Only sometimes. We added up today's separate prices for 9 sauna and cold plunge bundles, and the real saving ranged from **$1,999 to nothing**. Coldture's Contrast Recovery bundle ($5,999) really is $1,999 cheaper than its two parts. Redwood Outdoors' bundles save $699 to $999. All three Plunge bundles cost exactly what the two items cost on their own at today's sale prices, even though each page says "$5,000 to $6,000 off". If you want a Plunge, buy the plunge first and add the sauna later: you lose nothing and keep a 30-day exit.
+Only sometimes. We added up the separate prices for 9 sauna and cold plunge bundles, and the real saving ranged from **$1,999 to nothing**. Coldture's Contrast Recovery bundle ($5,999) was $1,999 cheaper than its two parts when we priced it on December 13. Redwood Outdoors' bundles saved $699 to $999. All three Plunge bundles cost exactly what the two items cost on their own, and that was still true on December 30 in Plunge's New Year Sale, even though the bundle pages say "$3,900 to $4,600 off". If you want a Plunge, buy the plunge first and add the sauna later: you lose nothing and keep a 30-day exit.
 
-*Researched from specs, prices and owner feedback; we haven't bought or used these bundles. Every price and spec was checked on the maker's own page on December 13, 2026. Sale prices change often, so add up the pieces yourself on the day you buy.*
+*Researched from specs, prices and owner feedback; we haven't bought or used these bundles. Every price and spec was checked on the maker's own page on December 13, 2026, and the Plunge prices again on December 30. Sale prices change often, so add up the pieces yourself on the day you buy.*
 
-![Bar chart comparing advertised and real savings on 8 sauna and cold plunge bundles. Plunge All-In plus The Sauna: $6,000 advertised, $0 real. Plunge All-In plus Sauna Mini: $5,900 advertised, $0 real. Plunge Pod plus Sauna Mini: $5,000 advertised, $0 real. Redwood Duo x Denali: $2,000 advertised, $999 real. Redwood Duo x Alaskan: $1,700 advertised, $699 real. Coldture Contrast Recovery: $2,000 advertised, $1,999 real. SaunaBox Elite: $751 advertised, $148 real. SaunaBox Pro: $450 advertised, bundle costs $2 more.](/img/sauna-and-cold-plunge-bundle-real-savings.png)
+What changed (Dec 30, 2026): Plunge's Black Friday prices ended and its New Year Sale (to January 4) is on. The All-In went from $6,990 to $7,990, The Sauna from $9,990 to $10,390, the Sauna Mini from $9,590 to $9,990 and the Pod from $4,890 to about $5,590, so each bundle costs $1,100 to $1,400 more than on December 13. The real bundle saving is still $0. We couldn't load Coldture's U.S. pages, Redwood's or SaunaBox's on December 30, so those rows keep their December 13 prices.
 
-*Advertised saving is the brand's "compare at" price minus the bundle price. Real saving is today's separate sale prices added up, minus the bundle price. Our math from the maker pages in the table below, checked Dec 13, 2026.*
+![Bar chart comparing advertised and real savings on 8 sauna and cold plunge bundles. Plunge All-In plus The Sauna: $4,600 advertised, $0 real. Plunge All-In plus Sauna Mini: $4,500 advertised, $0 real. Plunge Pod plus Sauna Mini: $3,900 advertised, $0 real. Redwood Duo x Denali: $2,000 advertised, $999 real. Redwood Duo x Alaskan: $1,700 advertised, $699 real. Coldture Contrast Recovery: $2,000 advertised, $1,999 real. SaunaBox Elite: $751 advertised, $148 real. SaunaBox Pro: $450 advertised, bundle costs $2 more.](/img/sauna-and-cold-plunge-bundle-real-savings.png)
+
+*Advertised saving is the brand's "compare at" price minus the bundle price. Real saving is the separate sale prices added up, minus the bundle price. Our math from the maker pages in the table below: Plunge checked Dec 30, 2026, the other brands Dec 13.*
 
 ## Is a sauna and cold plunge bundle actually cheaper?
 
 It depends entirely on the brand. The "compare at" number on a bundle page is usually the two items' old regular prices added together, and both items are already on sale by themselves. So the honest test is simple: open each item's own page, add the two sale prices, and compare that to the bundle.
 
-Here's what that test turned up today:
+Here's what that test turned up (Plunge on December 30, the others on December 13):
 
-- **Plunge**: All-In ($6,990) plus The Sauna ($9,990) is $16,980. The bundle is $16,980. Same for Pod + Sauna Mini ($4,890 + $9,590 = $14,480) and All-In + Sauna Mini ($6,990 + $9,590 = $16,580).
+- **Plunge**: All-In ($7,990) plus The Sauna ($10,390) is $18,380. The bundle is $18,380. Same for Pod + Sauna Mini ($5,590 + $9,990 = $15,580) and All-In + Sauna Mini ($7,990 + $9,990 = $17,980). The same test gave $0 on December 13 at the lower Black Friday prices.
 - **Coldture**: POD LITE sauna ($3,999) plus the Classic tub with Water Chiller Pro ($3,999) is $7,998. The bundle is $5,999. That's a real 25% off.
 - **Redwood Outdoors**: Duo sauna ($4,899) plus the Alaskan All-In-One plunge ($6,999) is $11,898; the bundle is $11,199. With the Denali plunge ($7,999), separate is $12,898 and the bundle is $11,899.
 - **SaunaBox (Titan Fitness)**: the Pro bundle is listed at $2,599, and its three parts add up to $2,597. The Elite bundle saves $148. Both bundles were out of stock today.
 
-Plunge's bundle pages also list extra Black Friday perks ("Additional Eligible Savings: Up to $1,200" and a free 2-year Extend plan). The Pod's own product page offers the same free Extend plan, so that isn't a bundle-only perk either.
+The perks aren't bundle-only either. On December 13 the bundle pages listed a free 2-year Extend plan, and the Pod's own page offered the same plan. By December 30 that offer was gone from the pages we read. The All-In's own page now includes a free maintenance kit (Plunge values it at $200) with every All-In, bundle or not.
 
 ## Sauna and cold plunge bundles compared: price, power and warranty
 
@@ -41,21 +43,21 @@ This is the only table we found that puts each bundle next to the price of its o
 | [Coldture Contrast Recovery](https://coldture.com/en-us/products/contrast-recovery-bundle) | POD LITE infrared (1-2 people) + Classic tub with Water Chiller Pro | $5,999 | [$3,999 + $3,999](https://coldture.com/en-us/collections/all) = $7,998 | **$1,999** | Both on standard 120V outlets; plunge draws 8A | 1 yr tub and chiller | Pre-order, ships in 8-10 weeks |
 | [Redwood Duo x Alaskan](https://www.redwoodoutdoors.com/products/duo-sauna-x-alaskan-cold-plunge) | Duo 2-person outdoor sauna, 6 kW Harvia + Alaskan All-In-One (104 gal, 37°F) | $11,199 | [$4,899](https://www.redwoodoutdoors.com/products/mini-cube-sauna-x-denali-cold-plunge) + [$6,999](https://www.redwoodoutdoors.com/products/alaskan-all-in-one-cold-plunge) = $11,898 | $699 | Sauna 240V/30A breaker; plunge 120V/12A max | 1 yr sauna and plunge; Harvia 5 yr on non-element parts | Curbside freight, cost shown at checkout |
 | [Redwood Duo x Denali](https://www.redwoodoutdoors.com/fire-and-ice) | Duo sauna + Denali All-In-One (80 gal, 37°F) | $11,899 | $4,899 + [$7,999](https://redwoodoutdoors.com/products/denali-all-in-one-cold-plunge-kit) = $12,898 | $999 | Sauna 240V/30A; plunge 120V/12A max | 1 yr sauna and plunge | Curbside freight |
-| [Plunge Pod + Sauna Mini](https://plunge.com/products/contrast-therapy-bundle-plunge-all-in-the-sauna) | Pod (87 gal) + The Sauna Mini (2 people) | $14,480 | [$4,890](https://plunge.com/products/evolve-pod) + [$9,590](https://plunge.com/products/the-sauna-mini) = $14,480 | **$0** | Sauna 240V/20A, NEMA L14-20; plunge 120V/15A dedicated | 1 yr plunge (app required), 2 yr sauna | Saunas ship in 8 business days |
-| [Plunge All-In + Sauna Mini](https://plunge.com/products/plunge-all-in-the-sauna-mini-bundle) | All-In (105 gal, 37°F) + The Sauna Mini | $16,580 | [$6,990](https://plunge.com/products/plunge-all-in) + $9,590 = $16,580 | **$0** | Sauna 240V/20A; plunge 120V/15A dedicated | 1 yr plunge (app required), 2 yr sauna | Free curbside on the bundle |
-| [Plunge All-In + The Sauna](https://plunge.com/products/bundle-plunge-all-in-sauna) | All-In + The Sauna (Standard 4-5 people or XL 6-7) | $16,980 | $6,990 + [$9,990](https://plunge.com/products/sauna) = $16,980 | **$0** | Standard sauna 240V/30A (L14-30); XL 240V/50A (14-50) | 1 yr plunge (app required), 2 yr sauna | Saunas ship in 8 business days |
+| [Plunge Pod + Sauna Mini](https://plunge.com/products/contrast-therapy-bundle-plunge-all-in-the-sauna) | Pod (87 gal) + The Sauna Mini (2 people) | $15,580 | [$5,590](https://plunge.com/products/evolve-pod) + [$9,990](https://plunge.com/products/the-sauna-mini) = $15,580 | **$0** | Sauna 240V/20A, NEMA L14-20; plunge 120V/15A dedicated | 1 yr plunge (app required), 2 yr sauna | Saunas ship in 8 business days |
+| [Plunge All-In + Sauna Mini](https://plunge.com/products/plunge-all-in-the-sauna-mini-bundle) | All-In (105 gal, 37°F) + The Sauna Mini | $17,980 | [$7,990](https://plunge.com/products/plunge-all-in) + $9,990 = $17,980 | **$0** | Sauna 240V/20A; plunge 120V/15A dedicated | 1 yr plunge (app required), 2 yr sauna | Free curbside on the bundle |
+| [Plunge All-In + The Sauna](https://plunge.com/products/bundle-plunge-all-in-sauna) | All-In + The Sauna (Standard 4-5 people or XL 6-7) | $18,380 | $7,990 + [$10,390](https://plunge.com/products/sauna) = $18,380 | **$0** | Standard sauna 240V/30A (L14-30); XL 240V/50A (14-50) | 1 yr plunge (app required), 2 yr sauna | Saunas ship in 8 business days |
 
-*Price check, Dec 13, 2026: the cheapest real bundle saving we found is Coldture's Contrast Recovery at $5,999 direct from [coldture.com](https://coldture.com/en-us/products/contrast-recovery-bundle). The cheapest pair with a chiller is SaunaBox Pro at $2,597 bought piece by piece, but its chiller is out of stock. No discount codes are listed here because no brand has given us one.*
+*Price check: the three Plunge rows are December 30, 2026 prices in Plunge's New Year Sale, which its banner says ends January 4. The other rows are from December 13, when the cheapest real bundle saving we found was Coldture's Contrast Recovery at $5,999 direct from [coldture.com](https://coldture.com/en-us/products/contrast-recovery-bundle), and the cheapest pair with a chiller was SaunaBox Pro at $2,597 bought piece by piece, with its chiller out of stock. The Pod's $5,590 is its $6,990 regular price less the $1,400 off shown on [Plunge's lineup page](https://plunge.com/pages/product-lineup-discounts); it also equals the bundle minus the Sauna Mini. No discount codes are listed here because no brand has given us one.*
 
 Two things the table makes plain. First, a bundle only saves money when the brand actually prices it below its parts, and Coldture and Redwood do while Plunge doesn't right now. Second, the electrical work matters more than the discount on most of these pairs. Every traditional sauna here needs a 240V circuit; only the Coldture and SaunaBox pairs run entirely on ordinary outlets.
 
 ## When does buying separately beat a bundle?
 
-Buy separately whenever the bundle saves less than a few hundred dollars, because buying one piece at a time lets you test the cold before committing to the heat. At Plunge, that's every bundle today.
+Buy separately whenever the bundle saves less than a few hundred dollars, because buying one piece at a time lets you test the cold before committing to the heat. At Plunge, that was every bundle on both days we checked.
 
 The return rules make this sharper. Plunge charges a 25% restocking fee on every returned product, and "a sauna cannot be returned once it has shipped" ([Plunge help center](https://help.plunge.com/hc/en-us/articles/52253866430612-Returns-Cancellations-Restocking-Fees-and-Refund-Timing)). If the bundle and the separate items cost the same, the bundle just means the non-returnable sauna ships at the same time as a plunge you haven't tried yet. Order the All-In first, use it for a few weeks, then add the sauna at whatever its sale price is then.
 
-At Coldture the math flips. Saving $1,999 is about the price of three years of chiller electricity and filters (see below), so if you're sure you want both, the bundle wins. The catch is the 8-10 week pre-order and the product form showing "Sold Out - Notify me" on the same page, so you may not have it before spring.
+At Coldture the math flips. Saving $1,999 is about the price of three years of chiller electricity and filters (see below), so if you're sure you want both, the bundle wins. The catch is the 8-10 week pre-order and the product form showing "Sold Out - Notify me" on the same page, so you may not have it before spring. Re-add the parts before you order: on December 30 Coldture's Canadian store was running a Boxing week sale ("up to 40% off"), and a sale on the parts shrinks the bundle's edge.
 
 Redwood sits in the middle. A $699 to $999 saving is real, but both pieces have only 1-year warranties, and Redwood's sitewide checkout discount ($500 off over $6,000, $1,000 off over $8,000, $1,200 off over $10,000 on its [Denali page](https://redwoodoutdoors.com/products/denali-all-in-one-cold-plunge-kit) today) applies to a cart of separate items too, as long as you order them together.
 
@@ -94,21 +96,21 @@ Heat and cold both put real stress on the heart and blood pressure. Talk to your
 
 ## What we couldn't verify
 
-The SaunaBox Pro bundle price comes from a stored copy of its page dated Nov 12, 2026, and the bundle is out of stock, so its -$2 "saving" may change when it's restocked. Redwood's Vista x Denali bundle showed $14,099 on its own page but "from $13,099" on the collection page, so we left it out. We couldn't find wattage for the Coldture POD LITE, the PlungeBox Chiller or any Plunge chiller, or a standalone price for the tub in SaunaBox's Essential bundle.
+The SaunaBox Pro bundle price comes from a stored copy of its page dated Nov 12, 2026, and the bundle is out of stock, so its -$2 "saving" may change when it's restocked. Redwood's Vista x Denali bundle showed $14,099 on its own page but "from $13,099" on the collection page, so we left it out. On December 30 we couldn't load Plunge's Pod page, Coldture's U.S. pages, Redwood's pages or SaunaBox's, so only the Plunge All-In, sauna and bundle prices are from that day. The Pod's $5,590 is worked out from the bundle price and Plunge's lineup page, not read off its own page. Coldture's Canadian store showed the Contrast Recovery bundle at $5,999 CAD against a $7,999 CAD regular price that day, which tells you nothing certain about U.S. prices. We didn't re-read Plunge's returns page. We couldn't find wattage for the Coldture POD LITE, the PlungeBox Chiller or any Plunge chiller, or a standalone price for the tub in SaunaBox's Essential bundle.
 
 ## FAQ
 
 **Is it cheaper to buy a sauna and cold plunge together?**
-At Coldture and Redwood, yes: $699 to $1,999 cheaper on Dec 13, 2026. At Plunge, no: each bundle equals the two items' separate sale prices.
+At Coldture and Redwood it was: $699 to $1,999 cheaper on Dec 13, 2026. At Plunge, no: on Dec 30 each bundle still equalled the two items' separate sale prices.
 
 **What is the cheapest sauna and cold plunge combo with a chiller?**
-SaunaBox's Pro pair (portable infrared tent, PlungeBox XL and a chiller to 35°F) adds up to $2,597, but the chiller is out of stock. Coldture's Contrast Recovery at $5,999 is the cheapest pair with a chiller you can order today, though it ships as an 8-10 week pre-order.
+SaunaBox's Pro pair (portable infrared tent, PlungeBox XL and a chiller to 35°F) adds up to $2,597, but the chiller is out of stock. Coldture's Contrast Recovery at $5,999 was the cheapest pair with a chiller you could order on Dec 13, as an 8-10 week pre-order.
 
 **Do I need an electrician for a sauna and cold plunge?**
 For any traditional sauna in these bundles, yes: they need a 240V circuit, which HomeGuide puts at $250 to $900. The Coldture and SaunaBox pairs plug into standard outlets. See [what a home sauna needs](/guides/home-sauna-requirements/) for the circuit each model takes.
 
 **Is the Plunge sauna bundle worth it?**
-The products may be, but the bundle itself saves nothing today versus buying them one at a time. Buying the plunge first keeps the 30-day return option before you commit to a sauna that can't be returned once shipped.
+The products may be, but the bundle itself saved nothing on Dec 13 or Dec 30 versus buying them one at a time. Buying the plunge first keeps the 30-day return option before you commit to a sauna that can't be returned once shipped.
 
 **How much does it cost to run a sauna and cold plunge?**
 About $640 a year for the Coldture pair including filters, and up to about $700 a year for a 6 kW outdoor sauna with a 1.5 HP chiller, at 18.17¢/kWh and 3 sauna sessions a week.
