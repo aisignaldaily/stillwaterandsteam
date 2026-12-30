@@ -124,7 +124,7 @@ If you're pregnant, have a pacemaker or another implant, or have a back, neck or
 
 Height ranges for the Osaki chairs and the WholeBody 5.1; wall clearance for the Osaki chairs and the Synca CirC; doorway widths for Synca, Kyota and Positive Posture; white-glove prices for Positive Posture, Synca and Kyota; and Osaki's restocking fee. Human Touch's product page and its comparison chart also disagree on the 8.0's reclined size (66 × 29 inches versus 64 × 35). If one of these numbers decides it for you, ask the seller in writing.
 
-More chair guides are on our [massage chairs hub](/massage-chairs/), and our [cold plunge warranty comparison](/guides/cold-plunge-warranty-compared/) applies the same read-the-fine-print approach to another big-ticket item.
+Deciding between the two biggest names here? Our [Osaki vs Human Touch comparison](/guides/osaki-vs-human-touch/) pairs their chairs at four price points. More chair guides are on our [massage chairs hub](/massage-chairs/), and our [cold plunge warranty comparison](/guides/cold-plunge-warranty-compared/) applies the same read-the-fine-print approach to another big-ticket item.
 
 ## FAQ
 

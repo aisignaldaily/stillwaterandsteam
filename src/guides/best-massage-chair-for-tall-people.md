@@ -125,7 +125,7 @@ If you have a back, neck or circulation condition, are pregnant, or use a pacema
 
 Osaki doesn't publish user heights on its dealer spec pages for the Ultima, Revive or Highpointe; those figures come only from Titan Chair's blog. Weight limits and dimensions for the Ultima and Revive weren't listed anywhere we looked. No maker says how it measures "fits up to" (whether the shoulder rollers reach your neck, or your feet reach the foot rollers), so two chairs rated 6'4" may not fit the same 6'4" person. Delivery prices for the Grande XL, Synca, Luraco and Dynasty weren't shown, and Synca's own site didn't load today.
 
-More chair guides live on the [massage chairs hub](/massage-chairs/). If you're also weighing heat for recovery, our [home sauna requirements guide](/guides/home-sauna-requirements/) covers the space and power side.
+If you're choosing between the Duke XL and a Human Touch chair, our [Osaki vs Human Touch comparison](/guides/osaki-vs-human-touch/) lines up their weight limits, doorways and labor coverage. More chair guides live on the [massage chairs hub](/massage-chairs/). If you're also weighing heat for recovery, our [home sauna requirements guide](/guides/home-sauna-requirements/) covers the space and power side.
 
 ## FAQ
 
