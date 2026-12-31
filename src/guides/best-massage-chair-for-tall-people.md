@@ -115,6 +115,8 @@ Plan on 6.5 to 7.5 feet of floor, front to back, once it's reclined. The Highpoi
 
 The doorway is usually the harder limit. The Duke XL and Highpointe go down to 28 and 30 inches only if the delivery crew takes them apart, and many crews won't do that or won't remove a door. Our [doorway width guide](/guides/massage-chair-doorway-width/) has the fees and what happens if it doesn't fit. Measure the door open, from the face of the door to the stop: a 32-inch door gives about 30.
 
+Shopping for a cold plunge too? Height ratings on tubs are just as loose; our [best cold plunge for tall people](/guides/best-cold-plunge-for-tall-people/) guide compares inside and outside lengths.
+
 ## Who should skip a big-and-tall chair?
 
 Skip one if you're 6'2" or under: a $1,999 WholeBody 8.0 covers you and fits through a 27-inch door. Skip one if it's going upstairs through standard interior doors and you can't confirm the crew will disassemble it. And skip the $12,000-plus chairs if height is the reason you're shopping; two of them stop at 6'4".

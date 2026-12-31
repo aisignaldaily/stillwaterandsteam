@@ -48,7 +48,7 @@ Pick the **Coldture Classic** if you want a hard tub that can sit outside throug
 
 Pick the Sun Home Horizontal if you want to lie back with your shoulders under. It holds 128 gallons for $3,999, the most water per dollar of any hard tub here, and Sun Home lists 32°F as the low end. The catch is that Sun Home doesn't publish the chiller's wattage, and its warranty wording disagrees with itself (more on that below).
 
-Pick the Sun Home Vertical at $3,799 if floor space is tight. It's a 35.4-inch cube, so it fits a corner of a garage where a 6-foot tub won't.
+Pick the Sun Home Vertical at $3,799 if floor space is tight. It's a 35.4-inch cube, so it fits a corner of a garage where a 6-foot tub won't. Over 6'3"? Check inside length first: our [cold plunges for tall people](/guides/best-cold-plunge-for-tall-people/) guide compares 10 tubs by length and height rating.
 
 Pick The Pod Company IcePod Pro with the Standard Chiller at $728 if you aren't sure you'll stick with it. It's an inflatable, so it's less insulated and less sturdy than a hard tub, and 41°F is the floor, not 37°F. But it costs about a fifth of the cheapest hard tub here, it uses the least power on the list, and The Pod Company now gives 2 years on the chiller for orders placed from January 15, 2026. Step up to Chiller 2.0 ($1,298 bundle) only if your room or patio runs above 85°F; that's the maker's own dividing line.
 
