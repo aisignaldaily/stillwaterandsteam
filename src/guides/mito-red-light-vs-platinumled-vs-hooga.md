@@ -152,6 +152,7 @@ Don't assume so. The FDA says [registration isn't approval or clearance](https:/
 - [Best red light therapy panel under $500: 12 compared](/guides/best-red-light-therapy-panel-under-500/)
 - [Red light panel vs mask vs mat vs blanket](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/)
 - [Best infrared sauna with red light therapy](/guides/best-infrared-sauna-with-red-light/)
+- [Red light therapy panel vs infrared sauna: cost and space](/guides/red-light-panel-vs-infrared-sauna/)
 - [Red light panel price calculator](/red-light-panel-calculator/)
 - [All red light therapy guides](/red-light-therapy/)
 

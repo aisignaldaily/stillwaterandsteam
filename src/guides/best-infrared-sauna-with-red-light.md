@@ -54,7 +54,7 @@ We spread each premium over five years of four sessions a week (1,040 sessions):
 | Sun Home Luminar add-on | $1,699 | about $1.63 |
 | Heavenly Heat red light model vs plain | $2,300 | about $2.21 |
 
-The trade-off isn't only money. Built-in light runs during the session, so you don't add 10-20 minutes to your routine, and you don't need floor space for a stand. If that matters more to you than $1,200 to $2,100, the built-in route makes sense. For a wider look at standalone formats, see our [red light panel vs mask vs mat vs blanket guide](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/).
+The trade-off isn't only money. Built-in light runs during the session, so you don't add 10-20 minutes to your routine, and you don't need floor space for a stand. If that matters more to you than $1,200 to $2,100, the built-in route makes sense. For a wider look at standalone formats, see our [red light panel vs mask vs mat vs blanket guide](/guides/red-light-panel-vs-mask-vs-mat-vs-blanket/). Still deciding between a panel and a sauna at all? Our [red light therapy panel vs infrared sauna](/guides/red-light-panel-vs-infrared-sauna/) guide compares 10 of them on floor space, circuit and cost per session.
 
 ## Which red light sauna should you buy?
 
